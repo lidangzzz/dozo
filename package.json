@@ -1,0 +1,34 @@
+{
+  "name": "dozo",
+  "version": "0.1.0",
+  "description": "A theorem prover in TypeScript inspired by Lean 4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint packages examples test --ext .ts",
+    "clean": "pnpm -r clean && rm -rf node_modules",
+    "example": "tsx examples/basic.ts"
+  },
+  "keywords": [
+    "theorem-prover",
+    "dependent-types",
+    "type-theory",
+    "proof-assistant",
+    "lean"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0",
+    "tsx": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}

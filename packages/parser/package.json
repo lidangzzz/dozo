@@ -1,0 +1,23 @@
+{
+  "name": "@dozo/parser",
+  "version": "0.1.0",
+  "description": "Parser for Dozo theorem prover",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@dozo/core": "workspace:*"
+  },
+  "keywords": ["theorem-prover", "parser"],
+  "license": "MIT"
+}

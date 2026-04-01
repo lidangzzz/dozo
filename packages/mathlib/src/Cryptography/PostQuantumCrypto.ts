@@ -1,0 +1,395 @@
+/**
+ * Post-Quantum Cryptography: lattice-based (LWE), code-based,
+ * hash-based signatures.
+ * Inspired by NIST PQC standardization.
+ */
+
+import {
+  Environment,
+  eSort,
+  lvlZero,
+  lvlSucc,
+} from '@dozo/core'
+
+export function createPostQuantumCryptoEnv(): Environment {
+  const env = Environment.empty()
+  env.axiom('Lattice', eSort(lvlSucc(lvlZero)))
+  env.axiom('LWE', eSort(lvlSucc(lvlZero)))
+  env.axiom('HashBasedSignature', eSort(lvlSucc(lvlZero)))
+  env.axiom('CodeBasedCrypto', eSort(lvlSucc(lvlZero)))
+  return env
+}
+
+// ============================================================================
+// Modular arithmetic utilities
+// ============================================================================
+
+function mod(a: number, q: number): number {
+  return ((a % q) + q) % q
+}
+
+function modPow(base: number, exp: number, m: number): number {
+  base = mod(base, m)
+  let result = 1
+  let b = base
+  let e = exp
+  while (e > 0) {
+    if (e & 1) result = (result * b) % m
+    e >>= 1
+    b = (b * b) % m
+  }
+  return result
+}
+
+// Simple deterministic PRNG for reproducibility
+function seededRandom(seed: number): () => number {
+  let s = seed
+  return () => {
+    s = (s * 1664525 + 1013904223) & 0x7fffffff
+    return s / 0x7fffffff
+  }
+}
+
+// ============================================================================
+// Lattice-Based (LWE)
+// ============================================================================
+
+/**
+ * Generate an LWE key pair.
+ * Public key: (A, b = A*s + e mod q)
+ * Secret key: s
+ *
+ * @param n - dimension
+ * @param q - modulus
+ */
+export function latticeKeyGen(
+  n: number,
+  q: number
+): {
+  publicKey: { A: number[][]; b: number[] }
+  secretKey: number[]
+} {
+  const rng = seededRandom(42 + n)
+
+  // Generate random n x n matrix A
+  const A: number[][] = []
+  for (let i = 0; i < n; i++) {
+    const row: number[] = []
+    for (let j = 0; j < n; j++) {
+      row.push(Math.floor(rng() * q))
+    }
+    A.push(row)
+  }
+
+  // Secret key s: small entries from {-1, 0, 1}
+  const s: number[] = []
+  for (let i = 0; i < n; i++) {
+    s.push(Math.floor(rng() * 3) - 1)
+  }
+
+  // Error vector e: small entries from {-1, 0, 1}
+  const e: number[] = []
+  for (let i = 0; i < n; i++) {
+    e.push(Math.floor(rng() * 3) - 1)
+  }
+
+  // b = A*s + e mod q
+  const b: number[] = []
+  for (let i = 0; i < n; i++) {
+    let sum = e[i]
+    for (let j = 0; j < n; j++) {
+      sum += A[i][j] * s[j]
+    }
+    b.push(mod(sum, q))
+  }
+
+  return { publicKey: { A, b }, secretKey: s }
+}
+
+/**
+ * LWE Encrypt a message (binary vector) using the public key.
+ *
+ * The publicKey parameter is the full LWE public key {A, b} packed as:
+ * publicKey = { A: the n x n matrix, b: the n-vector }
+ * We pass A and b separately via the keyGen output.
+ *
+ * Encryption (per-bit):
+ *   Choose random r in {-1, 0, 1}^n
+ *   u = A^T * r mod q          (n-vector)
+ *   v = <b, r> + (q/2) * m_i   (scalar, one per message bit)
+ *
+ * Returns { a: [u], b: [v_0, v_1, ...] }
+ */
+export function latticeEncrypt(
+  message: number[],
+  publicKeyA: number[][],
+  publicKeyB: number[],
+  q: number
+): { a: number[][]; b: number[] } {
+  const n = publicKeyA.length
+  const rng = seededRandom(123)
+
+  // Random vector r
+  const r: number[] = []
+  for (let i = 0; i < n; i++) {
+    r.push(Math.floor(rng() * 3) - 1)
+  }
+
+  // u = A^T * r mod q  (n-vector)
+  const u: number[] = []
+  for (let i = 0; i < n; i++) {
+    let sum = 0
+    for (let j = 0; j < n; j++) {
+      sum += publicKeyA[j][i] * r[j]
+    }
+    u.push(mod(sum, q))
+  }
+
+  // For each message bit, v = <b, r> + (q/2) * m_i mod q
+  const bDotR = mod(r.reduce((sum, ri, i) => sum + ri * publicKeyB[i], 0), q)
+  const v: number[] = []
+  for (let i = 0; i < message.length; i++) {
+    v.push(mod(bDotR + Math.floor(q / 2) * message[i], q))
+  }
+
+  return { a: [u], b: v }
+}
+
+/**
+ * LWE Decrypt a ciphertext using the secret key.
+ *
+ * Decryption:
+ *   For each bit: compute v - <u, s> mod q
+ *   If result is near q/2, bit is 1; if near 0, bit is 0.
+ *   The noise e from key generation means v - <u, s> = (q/2)*m + noise.
+ */
+export function latticeDecrypt(
+  ciphertext: { a: number[][]; b: number[] },
+  secretKey: number[],
+  q: number
+): number[] {
+  const n = secretKey.length
+  const u = ciphertext.a[0] // n-vector
+  const message: number[] = []
+
+  // <u, s> mod q
+  const uDotS = mod(u.reduce((sum, ui, i) => sum + ui * secretKey[i], 0), q)
+
+  for (let i = 0; i < ciphertext.b.length; i++) {
+    const diff = mod(ciphertext.b[i] - uDotS, q)
+    // Decode: if diff is closer to q/2, bit is 1; if closer to 0, bit is 0
+    const bit = diff > q / 4 && diff < 3 * q / 4 ? 1 : 0
+    message.push(bit)
+  }
+
+  return message
+}
+
+// ============================================================================
+// Lattice Membership
+// ============================================================================
+
+/**
+ * Check if given sample vectors belong to the lattice generated by the basis.
+ * A vector v is in the lattice L(B) if there exist integer coefficients c
+ * such that v = B * c.
+ *
+ * We check this approximately by solving B * x = v and verifying x is
+ * close to integer values.
+ */
+export function isLattice(
+  samples: number[][],
+  basis: number[][]
+): boolean {
+  const n = basis.length
+  if (n === 0) return samples.length === 0
+  const dim = basis[0].length
+
+  for (const sample of samples) {
+    // Solve basis^T * x = sample using least-squares approximation
+    // For square basis, just solve the linear system
+    const x = solveSystem(basis, sample)
+    if (x === null) return false
+
+    // Check if x is close to integer
+    for (const xi of x) {
+      if (Math.abs(xi - Math.round(xi)) > 0.01) return false
+    }
+  }
+
+  return true
+}
+
+/**
+ * Simple Gaussian elimination solver.
+ */
+function solveSystem(A: number[][], b: number[]): number[] | null {
+  const n = A.length
+  if (n === 0) return []
+  const m = A[0].length
+
+  // Augmented matrix
+  const aug: number[][] = []
+  for (let i = 0; i < n; i++) {
+    aug.push([...A[i], b[i]])
+  }
+
+  const tol = 1e-8
+  let col = 0
+  for (let row = 0; row < n && col < m; row++, col++) {
+    // Find pivot
+    let maxRow = row
+    for (let i = row + 1; i < n; i++) {
+      if (Math.abs(aug[i][col]) > Math.abs(aug[maxRow][col])) maxRow = i
+    }
+    if (Math.abs(aug[maxRow][col]) < tol) { col++; row--; continue }
+    ;[aug[row], aug[maxRow]] = [aug[maxRow], aug[row]]
+
+    for (let i = row + 1; i < n; i++) {
+      const factor = aug[i][col] / aug[row][col]
+      for (let j = col; j <= m; j++) {
+        aug[i][j] -= factor * aug[row][j]
+      }
+    }
+  }
+
+  // Back substitution
+  const x = new Array(m).fill(0)
+  for (let i = Math.min(n, m) - 1; i >= 0; i--) {
+    let pivotCol = -1
+    for (let j = 0; j < m; j++) {
+      if (Math.abs(aug[i][j]) > tol) { pivotCol = j; break }
+    }
+    if (pivotCol === -1) continue
+    x[pivotCol] = aug[i][m]
+    for (let j = pivotCol + 1; j < m; j++) {
+      x[pivotCol] -= aug[i][j] * x[j]
+    }
+    x[pivotCol] /= aug[i][pivotCol]
+  }
+
+  return x
+}
+
+// ============================================================================
+// Hash-Based Signatures (Lamport-like)
+// ============================================================================
+
+/**
+ * Create a hash-based signature for a message using a private key.
+ * Uses a simplified Lamport-style one-time signature scheme.
+ *
+ * The private key consists of random values, and the signature
+ * reveals one of two values per bit depending on the message hash.
+ */
+export function hashBasedSign(
+  message: number[],
+  privateKey: number[],
+  hashFn: (x: number) => number
+): number[] {
+  // Hash the message to get a digest
+  let digest = 0
+  for (let i = 0; i < message.length; i++) {
+    digest = hashFn(digest + message[i])
+  }
+
+  // Create signature by revealing private key elements
+  // based on bits of the digest
+  const signature: number[] = []
+  for (let bit = 0; bit < 8; bit++) {
+    const bitVal = (digest >> bit) & 1
+    // Each bit maps to two private key values: privateKey[2*bit] and privateKey[2*bit + 1]
+    const pkIdx = 2 * bit + bitVal
+    if (pkIdx < privateKey.length) {
+      signature.push(privateKey[pkIdx])
+    } else {
+      signature.push(hashFn(bitVal + bit))
+    }
+  }
+
+  return signature
+}
+
+// ============================================================================
+// Theorem Runner
+// ============================================================================
+
+export function runPostQuantumCryptoTheorems(): { name: string; result: boolean }[] {
+  const results: { name: string; result: boolean }[] = []
+
+  // --- Lattice Key Generation ---
+  const keyPair = latticeKeyGen(4, 97)
+  results.push({
+    name: 'lattice_key_gen_dimensions',
+    result: keyPair.publicKey.A.length === 4 &&
+      keyPair.publicKey.A[0].length === 4 &&
+      keyPair.secretKey.length === 4 &&
+      keyPair.publicKey.b.length === 4
+  })
+
+  // --- Lattice Encrypt/Decrypt Roundtrip ---
+  results.push({
+    name: 'lattice_encrypt_decrypt_roundtrip',
+    result: (() => {
+      const kp = latticeKeyGen(4, 97)
+      const msg = [1, 0, 1, 0]
+      const ct = latticeEncrypt(msg, kp.publicKey.A, kp.publicKey.b, 97)
+      const pt = latticeDecrypt(ct, kp.secretKey, 97)
+      return pt.length === msg.length && pt.every((b, i) => b === msg[i])
+    })()
+  })
+
+  // --- Lattice Membership ---
+  const basis = [[1, 0], [0, 1]]
+  const latticePoints = [[3, 5], [0, 0], [-2, 7]]
+  results.push({
+    name: 'lattice_membership_integer_lattice',
+    result: isLattice(latticePoints, basis)
+  })
+
+  const nonLatticePoints = [[0.5, 1], [1, Math.PI]]
+  results.push({
+    name: 'lattice_non_membership',
+    result: !isLattice(nonLatticePoints, basis)
+  })
+
+  // --- Hash-Based Signatures ---
+  const simpleHash = (x: number) => ((x * 31 + 17) % 256 + 256) % 256
+  const privKey = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160]
+  const sig = hashBasedSign([1, 0, 1, 1], privKey, simpleHash)
+  results.push({
+    name: 'hash_based_sign_length',
+    result: sig.length === 8
+  })
+
+  // Signature should be deterministic
+  const sig2 = hashBasedSign([1, 0, 1, 1], privKey, simpleHash)
+  results.push({
+    name: 'hash_based_sign_deterministic',
+    result: sig.every((v, i) => v === sig2[i])
+  })
+
+  // Different messages should produce different signatures
+  const sig3 = hashBasedSign([0, 1, 0, 1], privKey, simpleHash)
+  results.push({
+    name: 'hash_based_sign_different_messages',
+    result: !sig.every((v, i) => v === sig3[i])
+  })
+
+  // --- Environment ---
+  const env = createPostQuantumCryptoEnv()
+  results.push({
+    name: 'env_has_Lattice',
+    result: env.has('Lattice')
+  })
+  results.push({
+    name: 'env_has_LWE',
+    result: env.has('LWE')
+  })
+  results.push({
+    name: 'env_has_HashBasedSignature',
+    result: env.has('HashBasedSignature')
+  })
+
+  return results
+}
