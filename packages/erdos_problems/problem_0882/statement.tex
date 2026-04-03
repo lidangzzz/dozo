@@ -1,0 +1,31 @@
+What is the size of the largest $A\subseteq \{1,\ldots,n\}$ such that in the set\[\left\{ \sum_{a\in S} a : \emptyset\neq S\subseteq A\right\}\]no two distinct elements divide each other?
+
+A problem of Erd\H{o}s and S\'{a}rk\H{o}zy. The greedy algorithm shows that\[\lvert A\rvert\geq (1-o(1))\log_3 n\]is possible, but Erd\H{o}s and S\'{a}rk\H{o}zy speculated that $\lvert A\rvert=(1-o(1))\log_2n$ is possible.
+
+In \cite{Er98} Erd\H{o}s reports (but gives no reference) that S\'{a}ndor has proved that $\lvert A\rvert=(1-o(1))\log_2 n$ is achievable, taking $A=\{ 2^i+m2^m : 0\leq i<m\}$ and $n=2^{m-1}+m2^m$.
+
+Erd\H{o}s, Lev, Rauzy, S\'{a}ndor, and S\'{a}rk\"{o}zy \cite{ELRSS99} proved that\[\lvert A\rvert > \log_2 n -1\]is achievable, taking $A=\{2^m-2^{m-1},2^m-2^{m-2},\ldots,2^m-1\}$. This property also implies that $\sum_{a\in S}a$ are distinct for distinct subsets $S$, whence
+
+implies\[\lvert A\rvert \leq \log_2 n+\tfrac{1}{2}\log_2\log n+O(1),\]and likely $\lvert A\rvert\leq \log_2n+O(1)$.
+
+See also
+
+.
+
+References
+
+[ELRSS99] Erd\H{o}s, P. and Lev, V. and Rauzy, G. and S\'andor, C. and
+
+S\'ark\"ozy, A.,
+
+Greedy algorithm, arithmetic progressions, subset sums and
+
+divisibility
+
+. Discrete Math. (1999), 119--135.
+
+[Er98] Erd\H{o}s, Paul,
+
+Some of my new and almost new problems and results in combinatorial number theory
+
+. Number theory (Eger, 1996) (1998), 169-180.

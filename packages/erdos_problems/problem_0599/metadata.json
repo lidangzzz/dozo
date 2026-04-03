@@ -1,0 +1,20 @@
+{
+  "number": "599",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Erd\u0151s-Menger conjecture",
+  "tags": [
+    "graph theory",
+    "set theory"
+  ]
+}

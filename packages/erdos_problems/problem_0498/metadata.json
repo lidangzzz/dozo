@@ -1,0 +1,20 @@
+{
+  "number": "498",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-01-27"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "strong Littlewood-Offord problem",
+  "tags": [
+    "combinatorics",
+    "analysis"
+  ]
+}

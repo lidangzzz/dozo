@@ -1,0 +1,20 @@
+{
+  "number": "163",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-09-13"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Burr-Erd\u0151s conjecture",
+  "tags": [
+    "graph theory",
+    "ramsey theory"
+  ]
+}

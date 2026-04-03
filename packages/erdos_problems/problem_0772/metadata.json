@@ -1,0 +1,20 @@
+{
+  "number": "772",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+  ]
+}

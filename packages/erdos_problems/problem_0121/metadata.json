@@ -1,0 +1,27 @@
+{
+  "number": "121",
+  "prize": "no",
+  "status": {
+    "state": "disproved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A028391",
+    "A013928",
+    "A372306",
+    "A373319",
+    "A372306",
+    "A373178",
+    "A360659",
+    "A373114",
+    "A143301"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "squares"
+  ]
+}

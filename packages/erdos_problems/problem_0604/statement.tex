@@ -1,0 +1,33 @@
+Given $n$ distinct points $A\subset\mathbb{R}^2$ must there be a point $x\in A$ such that\[\#\{ d(x,y) : y \in A\} \gg n^{1-o(1)}?\]Or even $\gg n/\sqrt{\log n}$?
+
+The pinned distance problem, a stronger form of
+
+. The example of an integer grid show that $n/\sqrt{\log n}$ would be best possible.
+
+It may be true that there are $\gg n$ many such points (Hunter has noted in the comments that this trivially follows from the existence of a single point), or that this is true on average - for example, if $d(x)$ counts the number of distinct distances from $x$ then in \cite{Er75f} ErdHös conjectured\[\sum_{x\in A}d(x) \gg \frac{n^2}{\sqrt{\log n}},\]where $A\subset \mathbb{R}^2$ is any set of $n$ points.
+
+In \cite{Er97e} ErdHös offers \$500 for a solution to this problem, but it is unclear whether he intended this for proving the existence of a single such point or for $\gg n$ many such points.
+
+In \cite{Er97e} ErdHös wrote that he initially 'overconjectured' and thought that the answer to this problem is the same as for the number of distinct distances between all pairs (see
+
+), but this was disproved by Harborth. It could be true that the answers are the same up to an additive factor of $n^{o(1)}$.
+
+The best known bound is\[\gg n^{c-o(1)},\]due to Katz and Tardos \cite{KaTa04}, where\[c=\frac{48-14e}{55-16e}=0.864137\cdots.\]
+
+[Er75f] ErdHös, Paul,
+
+On some problems of elementary and combinatorial geometry
+
+. Ann. Mat. Pura Appl. (4) (1975), 99-108.
+
+[Er97e] ErdHös, Paul,
+
+Some of my favourite unsolved problems
+
+. Math. Japon. (1997), 527-537.
+
+[KaTa04] Katz, Nets Hawk and Tardos, G\'{a}bor,
+
+A new entropy inequality for the ErdHös distance problem
+
+. Towards a theory of geometric graphs (2004), 119-126.

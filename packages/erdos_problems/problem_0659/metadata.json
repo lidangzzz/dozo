@@ -1,0 +1,19 @@
+{
+  "number": "659",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-01-14"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-11-12"
+  },
+  "tags": [
+    "geometry",
+    "distances"
+  ]
+}

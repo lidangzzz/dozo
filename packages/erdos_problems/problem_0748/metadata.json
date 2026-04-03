@@ -1,0 +1,19 @@
+{
+  "number": "748",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A007865"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Cameron-Erd\u0151s conjecture",
+  "tags": [
+    "number theory"
+  ]
+}

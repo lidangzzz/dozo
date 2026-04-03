@@ -1,0 +1,20 @@
+{
+  "number": "271",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A005487"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Stanley sequences",
+  "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+  ]
+}

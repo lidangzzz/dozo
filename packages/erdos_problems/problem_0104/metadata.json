@@ -1,0 +1,18 @@
+{
+  "number": "104",
+  "prize": "$100",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A003829"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "geometry"
+  ]
+}

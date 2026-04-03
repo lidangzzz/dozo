@@ -1,0 +1,20 @@
+{
+  "number": "391",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A034258",
+    "A034259"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "factorials"
+  ]
+}

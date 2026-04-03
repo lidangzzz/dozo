@@ -1,0 +1,117 @@
+{
+  "name": "Erdos Problem #40",
+  "description": "Lean 4 formalization with DAG structure",
+  "layers": [
+    {
+      "layer": 0,
+      "name": "Axioms",
+      "file": "Erdos40/Axioms.lean",
+      "vertices": [
+        {"id": "pigeonhole_principle", "type": "theorem"},
+        {"id": "limsup_le_of_eventually_le", "type": "theorem"},
+        {"id": "eventually_lt_of_limsup_lt", "type": "theorem"},
+        {"id": "exists_bound_of_limsup_lt_top", "type": "theorem"}
+      ]
+    },
+    {
+      "layer": 1,
+      "name": "Definitions",
+      "file": "Erdos40/Definitions.lean",
+      "vertices": [
+        {"id": "additiveConvolution", "type": "def"},
+        {"id": "sumset", "type": "def"},
+        {"id": "countingFunction", "type": "def"},
+        {"id": "density", "type": "def"},
+        {"id": "AsymptoticLowerBound", "type": "def"},
+        {"id": "LittleO", "type": "def"},
+        {"id": "TendsToInfinity", "type": "def"},
+        {"id": "Erdos40Condition", "type": "def"},
+        {"id": "UnboundedLimsup", "type": "def"}
+      ]
+    },
+    {
+      "layer": 2,
+      "name": "BasicLemmas",
+      "file": "Erdos40/BasicLemmas.lean",
+      "vertices": [
+        {"id": "limsup_finite_implies_uniform_bound", "type": "theorem"},
+        {"id": "sum_convolution_eq_pairs_sum", "type": "theorem"},
+        {"id": "pairs_bound_eq_square", "type": "theorem"},
+        {"id": "sumset_card_le_2N", "type": "theorem"},
+        {"id": "max_ge_average", "type": "theorem"},
+        {"id": "growth_implies_little_o", "type": "theorem"},
+        {"id": "sqrt_tendsto_atTop", "type": "theorem"}
+      ]
+    },
+    {
+      "layer": 3,
+      "name": "IntermediateLemmas",
+      "file": "Erdos40/IntermediateLemmas.lean",
+      "vertices": [
+        {"id": "uniform_bound_from_limsup", "type": "theorem"},
+        {"id": "bounded_representations", "type": "theorem"},
+        {"id": "max_convolution_ge_average", "type": "theorem"},
+        {"id": "convolution_sum_eq_card_squared", "type": "theorem"},
+        {"id": "support_size_bound", "type": "theorem"},
+        {"id": "convolution_average_bound", "type": "theorem"}
+      ]
+    },
+    {
+      "layer": 4,
+      "name": "KeyLemmas",
+      "file": "Erdos40/KeyLemmas.lean",
+      "vertices": [
+        {"id": "density_upper_bound", "type": "theorem"},
+        {"id": "large_convolution_from_small_density", "type": "theorem"},
+        {"id": "bounded_implies_density_threshold", "type": "theorem"},
+        {"id": "contradiction_when_g_large", "type": "theorem"}
+      ]
+    },
+    {
+      "layer": 5,
+      "name": "Propositions",
+      "file": "Erdos40/Propositions.lean",
+      "vertices": [
+        {"id": "prop_I_bounded_limsup_implies_density_bound", "type": "theorem"},
+        {"id": "prop_II_hypothesis_density", "type": "theorem"},
+        {"id": "prop_III_growth_implies_small", "type": "theorem"},
+        {"id": "prop_IV_density_incompatibility", "type": "theorem"},
+        {"id": "prop_IV'_simplified", "type": "theorem"}
+      ]
+    },
+    {
+      "layer": 6,
+      "name": "Contradiction",
+      "file": "Erdos40/MainTheorem.lean",
+      "vertices": [
+        {"id": "limsup_finite_implies_upper_density", "type": "theorem"}
+      ]
+    },
+    {
+      "layer": 7,
+      "name": "MainTheorem",
+      "file": "Erdos40/MainTheorem.lean",
+      "vertices": [
+        {"id": "erdos_problem_40_main", "type": "theorem", "root": true},
+        {"id": "exists_large_convolution'", "type": "theorem"},
+        {"id": "main_theorem_complete", "type": "theorem"}
+      ]
+    }
+  ],
+  "edges": [
+    {"from": "limsup_finite_implies_uniform_bound", "to": "uniform_bound_from_limsup"},
+    {"from": "uniform_bound_from_limsup", "to": "density_upper_bound"},
+    {"from": "density_upper_bound", "to": "bounded_implies_density_threshold"},
+    {"from": "bounded_implies_density_threshold", "to": "prop_I_bounded_limsup_implies_density_bound"},
+    {"from": "Erdos40Condition", "to": "prop_II_hypothesis_density"},
+    {"from": "TendsToInfinity", "to": "growth_implies_little_o"},
+    {"from": "growth_implies_little_o", "to": "prop_III_growth_implies_small"},
+    {"from": "prop_I_bounded_limsup_implies_density_bound", "to": "limsup_finite_implies_upper_density"},
+    {"from": "limsup_finite_implies_upper_density", "to": "erdos_problem_40_main"},
+    {"from": "prop_II_hypothesis_density", "to": "erdos_problem_40_main"},
+    {"from": "erdos_problem_40_main", "to": "exists_large_convolution'"},
+    {"from": "erdos_problem_40_main", "to": "main_theorem_complete"}
+  ],
+  "proof_strategy": "proof_by_contradiction",
+  "key_insight": "bounded_limsup_implies_upper_density_∼_√N_but_hypothesis_gives_∼_√N/g(N)_with_g(N)_→_∞"
+}

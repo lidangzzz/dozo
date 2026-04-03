@@ -1,0 +1,21 @@
+{
+  "number": "468",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A167485",
+    "A387502",
+    "A387503"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "divisors"
+  ]
+}

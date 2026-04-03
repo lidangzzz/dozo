@@ -1,0 +1,19 @@
+{
+  "number": "1099",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-10-19"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-28"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "number theory",
+    "divisors"
+  ]
+}

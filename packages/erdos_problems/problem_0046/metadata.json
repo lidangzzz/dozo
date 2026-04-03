@@ -1,0 +1,20 @@
+{
+  "number": "46",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2025-12-29"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "unit fractions",
+    "ramsey theory"
+  ]
+}

@@ -1,0 +1,23 @@
+Define $f(N)$ be the minimal $k$ such that the following holds: if $G$ is an abelian group of size $N$ and $A\subseteq G$ is a random set of size $k$ then, with probability $\geq 1/2$, all elements of $G$ can be written as $\sum_{x\in S}x$ for some $S\subseteq A$. Is\[f(N) \leq \log_2 N+o(\log\log N)?\]
+
+ErdHös and R\'{e}nyi \cite{ErRe65} proved that\[f(N) \leq \log_2N+O(\log\log N).\]ErdHös believed improving this to $o(\log\log N)$ is impossible.
+
+ErdHös and Hall \cite{ErHa78b} proved that it is not true that\[f(N) \leq \log_2N+o(\log\log\log N).\]ChatGPT and Tang have
+
+, confirming ErdHös' belief, showing that if $f(N)\leq \log_2 N+o(\log\log N)$ then, for all large enough primes $p$, a random subset of $\mathbb{F}_p$ of size $\leq f(p)$ fails to generate $\mathbb{F}_p$ in this way.
+
+See also
+
+.
+
+[ErHa78b] Erd\H os, P. and Hall, R. R.,
+
+Some new results in probabilistic group theory
+
+. Comment. Math. Helv. (1978), 448--457.
+
+[ErRe65] ErdHös, P. and R\'{e}nyi, A.,
+
+Probabilistic methods in group theory
+
+. J. Analyse Math. (1965), 127-138.

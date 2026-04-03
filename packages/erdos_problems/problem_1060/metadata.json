@@ -1,0 +1,18 @@
+{
+  "number": "1060",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-09-28"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-13"
+  },
+  "oeis": [
+    "A327153"
+  ],
+  "tags": [
+    "number theory"
+  ]
+}

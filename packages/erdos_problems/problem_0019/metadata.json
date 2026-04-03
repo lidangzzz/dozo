@@ -1,0 +1,19 @@
+{
+  "number": "19",
+  "prize": "$500",
+  "status": {
+    "state": "decidable",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "graph theory",
+    "chromatic number"
+  ]
+}

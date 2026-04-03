@@ -1,0 +1,19 @@
+{
+  "number": "183",
+  "prize": "$250",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A003323"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "graph theory",
+    "ramsey theory"
+  ]
+}

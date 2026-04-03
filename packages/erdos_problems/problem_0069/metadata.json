@@ -1,0 +1,19 @@
+{
+  "number": "69",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-12-2"
+  },
+  "oeis": [
+    "A262153"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "irrationality"
+  ]
+}

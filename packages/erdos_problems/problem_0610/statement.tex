@@ -1,0 +1,41 @@
+For a graph $G$ let $\tau(G)$ denote the minimal number of vertices that include at least one from each maximal clique of $G$ (sometimes called the clique transversal number).
+
+Estimate $\tau(G)$. In particular, is it true that if $G$ has $n$ vertices then\[\tau(G) \leq n-\omega(n)\sqrt{n}\]for some $\omega(n)\to \infty$, or even\[\tau(G) \leq n-c\sqrt{n\log n}\]for some absolute constant $c>0$?
+
+A problem of ErdHös, Gallai, and Tuza \cite{EGT92}, who proved that\[\tau(G) \leq n-\sqrt{2n}+O(1).\]This would be best possible, since there exist triangle-free graphs with all independent sets of size $O(\sqrt{n\log n})$, which follows from the lower bound for $R(3,k)$ by Kim \cite{Ki95} (see
+
+).
+
+Indeed, ErdHös, Gallai, and Tuza speculate that if $f(n)$ is the largest $k$ such that every triangle-free graph on $n$ vertices contains an independent set on $f(n)$ vertices, then $\tau(G)\leq n-f(n)$.
+
+A positive answer to this problem would follow from a positive answer to
+
+(since Ajtai, Koml\'{o}s, and Szemer\'{e}di \cite{AKS80} have proved that the $H(n)$ defined there satisfies $H(n)\gg \sqrt{n\log n}$).
+
+See also
+
+,
+
+,
+
+and
+
+.
+
+[AKS80] Ajtai, Mikl\'{o}s and Koml\'{o}s, J\'{a}nos and Szemer\'{e}di, Endre,
+
+A note on Ramsey numbers
+
+. J. Combin. Theory Ser. A (1980), 354-360.
+
+[EGT92] ErdHös, Paul and Gallai, Tibor and Tuza, Zsolt,
+
+Covering the cliques of a graph with vertices
+
+. Discrete Math. (1992), 279-289.
+
+[Ki95] Kim, J. H.,
+
+The Ramsey number $R(3,t)$ has order of magnitude $t^2/\log t$
+
+. Random Structures and Algorithms (1995), 173-207.

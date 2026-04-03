@@ -1,0 +1,19 @@
+{
+  "number": "120",
+  "prize": "$100",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-23"
+  },
+  "comments": "Erd\u0151s similarity problem",
+  "tags": [
+    "combinatorics"
+  ]
+}

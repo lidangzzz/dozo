@@ -1,0 +1,18 @@
+{
+  "number": "511",
+  "prize": "no",
+  "status": {
+    "state": "disproved",
+    "last_update": "2025-09-15"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "analysis"
+  ]
+}

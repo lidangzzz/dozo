@@ -1,0 +1,19 @@
+{
+  "number": "331",
+  "prize": "no",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2026-01-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-20"
+  },
+  "tags": [
+    "number theory",
+    "additive combinatorics"
+  ]
+}

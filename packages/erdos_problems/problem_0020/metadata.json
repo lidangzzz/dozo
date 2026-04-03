@@ -1,0 +1,19 @@
+{
+  "number": "20",
+  "prize": "$1000",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A332077"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "comments": "sunflower conjecture",
+  "tags": [
+    "combinatorics"
+  ]
+}

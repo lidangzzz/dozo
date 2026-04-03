@@ -1,0 +1,23 @@
+{
+  "number": "201",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A003002",
+    "A003003",
+    "A003004",
+    "A003005",
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+  ]
+}

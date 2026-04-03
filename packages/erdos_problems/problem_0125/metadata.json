@@ -1,0 +1,19 @@
+{
+  "number": "125",
+  "prize": "no",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2026-03-30"
+  },
+  "oeis": [
+    "A367090"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-09"
+  },
+  "tags": [
+    "number theory",
+    "base representations"
+  ]
+}

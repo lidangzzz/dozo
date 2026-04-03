@@ -1,0 +1,23 @@
+Let $k$ be a large fixed constant. Let $f_k(n)$ be the minimal $m$ such that there exists a graph $G$ on $n$ vertices with chromatic number $k$, such that every proper subgraph has chromatic number $<k$, and $G$ can be made bipartite by deleting $m$ edges.
+
+Is it true that $f_k(n)\to \infty$ as $n\to \infty$? In particular, is it true that $f_4(n) \gg \log n$?
+
+A problem of ErdHös, Hajnal, and Szemer\'{e}di \cite{EHS82}. Odd cycles show that $f_3(n)=1$, but they expected $f_4(n)\to \infty$. Gallai \cite{Ga68} gave a construction which shows\[f_4(n) \ll n^{1/2},\]and Lov\'{a}sz extended this to show\[f_k(n) \ll n^{1-\frac{1}{k-2}}.\]This conjecture was disproved by R\"{o}dl and Tuza \cite{RoTu85}, who proved that in fact $f_k(n)=\binom{k-1}{2}$ (for all sufficiently large $n$).
+
+[EHS82] ErdHös, P. and Hajnal, A. and Szemer\'{e}di, E.,
+
+On almost bipartite large chromatic graphs
+
+. Theory and practice of combinatorics (1982), 117-123.
+
+[Ga68] T. Gallai,
+
+On covering of graphs
+
+. Theory of Graphs, Proc. Coll. Tihany, Hungary (1968), 231-236.
+
+[RoTu85] R\"odl, Vojt\v ech and Tuza, Zsolt,
+
+On color critical graphs
+
+. J. Combin. Theory Ser. B (1985), 204-213.

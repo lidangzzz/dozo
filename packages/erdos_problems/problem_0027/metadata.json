@@ -1,0 +1,19 @@
+{
+  "number": "27",
+  "prize": "$100",
+  "status": {
+    "state": "disproved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "covering systems"
+  ]
+}

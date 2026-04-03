@@ -1,0 +1,19 @@
+{
+  "number": "526",
+  "prize": "no",
+  "status": {
+    "state": "solved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "probability",
+    "geometry"
+  ]
+}

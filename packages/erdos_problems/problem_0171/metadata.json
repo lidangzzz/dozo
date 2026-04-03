@@ -1,0 +1,20 @@
+{
+  "number": "171",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A156989"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "density Hales-Jewett",
+  "tags": [
+    "additive combinatorics",
+    "combinatorics"
+  ]
+}

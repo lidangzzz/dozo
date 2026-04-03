@@ -1,0 +1,21 @@
+{
+  "number": "340",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A080200",
+    "A005282"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "additive combinatorics",
+    "sidon sets"
+  ]
+}

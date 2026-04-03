@@ -1,0 +1,20 @@
+{
+  "number": "508",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-09"
+  },
+  "comments": "Hadwiger-Nelson problem",
+  "tags": [
+    "geometry",
+    "ramsey theory"
+  ]
+}

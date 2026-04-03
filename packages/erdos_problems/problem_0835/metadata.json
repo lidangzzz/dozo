@@ -1,0 +1,19 @@
+{
+  "number": "835",
+  "prize": "no",
+  "status": {
+    "state": "verifiable",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-26"
+  },
+  "tags": [
+    "graph theory",
+    "hypergraphs"
+  ]
+}

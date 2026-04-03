@@ -1,0 +1,73 @@
+Let $A,B\subseteq \mathbb{N}$ be infinite sets such that $A+B$ contains all large integers. Let $A(x)=\lvert A\cap [1,x]\rvert$ and similarly for $B(x)$. Is it true that if $A(x)B(x)\sim x$ then\[A(x)B(x)-x\to \infty\]as $x\to \infty$?
+
+A conjecture of Erd\H{o}s and Danzer. Such sets $A$ and $B$ (with all large integers in $A+B$ and $A(x)B(x)\sim x$) are called exact additive complements. Danzer \cite{Da64} proved that exact additive complements exist (Hanani had earlier conjectured they do not exist, as reported in \cite{Er57} and \cite{Er61}).
+
+The answer is yes, proved by S\'{a}rk\"{o}zy and Szemer\'{e}di \cite{SaSz94}, who actually proved that it is impossible for\[A(x)B(x)-x=o(A(x)).\]This was improved by Chen and Fang \cite{ChFa15}, who proved $A(x)B(x)-x\ll A(x)^c$ cannot hold for any constant $c>0$.
+
+Narkiewicz \cite{Na59} proved that, under the given assumptions (and perhaps swapping $A$ and $B$) we must have $A(2x)/A(x)\to 1$ and $B(2x)/B(x)\to 2$.
+
+Ruzsa \cite{Ru17} has constructed, for any function $w(x)\to \infty$, such a pair of sets with\[A(x)B(x)-x<w(x)\]for infinitely many $x$. Ruzsa also proves that, if $a^*(x)=\max A \cap [1,x]$ and $A$ and $B$ satisfy the conditions in the problem then (after possibly changing the roles of $A$ and $B$)\[A(x)B(x)-x > (1-o(1))\frac{a^*(x)}{A(x)}.\](Note that Narkiewicz' result implies $A(x)< a^*(x)^{o(1)}$, so the right-hand side grows faster than any power of $A(x)$.)
+
+Chen and Fang \cite{ChFa10} proved the stronger statement that $A(x)B(x)-x\to \infty$ if $A$ and $B$ are infinite sets such that $A+B$ contains all large integers and\[\limsup_{x\to \infty}\frac{A(x)B(x)}{x}<\frac{5}{4}.\]They later \cite{ChFa14} improved $5/4$ to $3-\sqrt{3}\approx 1.268$, and Chen
+
+that this should be true with $3/2$. This is sharp, as Chen and Fang \cite{ChFa11} also proved that there exist such $A$ and $B$ with\[\limsup_{x\to \infty}\frac{A(x)B(x)}{x}=\frac{3}{2}\]for which $A(x)B(x)-x=1$ for infinitely many $x$.
+
+References
+
+[ChFa10] Fang, Jin-Hui and Chen, Yong-Gao,
+
+On additive complements
+
+. Proc. Amer. Math. Soc. (2010), 1923--1927.
+
+[ChFa11] Chen, Yong-Gao and Fang, Jin-Hui,
+
+On additive complements. {II}
+
+. Proc. Amer. Math. Soc. (2011), 881--883.
+
+[ChFa14] Fang, Jin-Hui and Chen, Yong-Gao,
+
+On additive complements. {III}
+
+. J. Number Theory (2014), 83--91.
+
+[ChFa15] Chen, Yong-Gao and Fang, Jin-Hui,
+
+On a conjecture of {S}\'ark\"ozy and {S}zemer\'edi
+
+. Acta Arith. (2015), 47--58.
+
+[Da64] Danzer, L.,
+
+\"{U}ber eine Frage von G. Hanani aus der additiven
+
+Zahlentheorie
+
+. J. Reine Angew. Math. (1964), 392-394.
+
+[Er57] Erd\H{o}s, Paul,
+
+Some unsolved problems
+
+. Michigan Math. J. (1957), 291-300.
+
+[Er61] Erd\H{o}s, Paul,
+
+Some unsolved problems
+
+. Magyar Tud. Akad. Mat. Kutat\'{o} Int. K\"{o}zl. (1961), 221-254.
+
+[Na59] No reference found.
+
+[Ru17] Ruzsa, Imre Z.,
+
+Exact additive complements
+
+. Q. J. Math. (2017), 227-235.
+
+[SaSz94] S\'{a}rk\"ozy, A. and Szemer\'{e}di, E.,
+
+On a problem in additive number theory
+
+. Acta Math. Hungar. (1994), 237-245.

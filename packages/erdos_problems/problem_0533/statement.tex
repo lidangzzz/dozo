@@ -1,0 +1,35 @@
+Let $\delta>0$. If $n$ is sufficiently large and $G$ is a graph on $n$ vertices with no $K_5$ and at least $\delta n^2$ edges then $G$ contains a set of $\gg_\delta n$ vertices containing no triangle.
+
+In other words, is it true that\[\delta_3(5)=\lim_{\epsilon \to 0}\lim_{n\to \infty}\frac{\mathrm{RT}_3(n,K_5,\epsilon n)}{n^2}=0,\]where $\mathrm{RT}$ is the Ramsey-Tur\'{a}n number.
+
+A problem of ErdHös, Hajnal, Simonovits, S\'{o}s, and Szemer\'{e}di, who could prove that $\delta_3(5) \leq 1/12$ (with $\delta$ defined above), and could further prove that the analogous $\delta_3(4)=0$.
+
+They further observed that $\delta_3(7)\geq 1/4$: by a construction of ErdHös and Rogers \cite{ErRo62} (see
+
+) there exists some constant $c>0$ such that, for all large $n$, there is a graph on $n$ vertices which contains no $K_4$ and every set of at least $n^{1-c}$ vertices contains a triangle. If we take two vertex disjoint copies of this graph and add all edges between the two copies then this yields a graph on $2n$ vertices with $\geq n^2$ edges, which contains no $K_7$, yet every set of at least $2n^{1-c}$ vertices contains a triangle.
+
+This is false, and disproved by Balogh and Lenz \cite{BaLe13}, who showed $\delta_3(5)>0$. The correct threshold is $\delta_3(5)=1/12$, the remaining lower bound of $\delta_3(5)\geq 1/12$ due to a construction of Liu, Reiher, Sharifzadeh, and Staden \cite{LRSS21}.
+
+See also
+
+and
+
+.
+
+[BaLe13] Balogh, J\'ozsef and Lenz, John,
+
+On the {R}amsey-{T}ur\'an numbers of graphs and hypergraphs
+
+. Israel J. Math. (2013), 45--68.
+
+[ErRo62] ErdHös, P. and Rogers, C. A.,
+
+The construction of certain graphs
+
+. Canadian J. Math. (1962), 702-707.
+
+[LRSS21] H. Liu, C. Reiher, M. Sharifzadeh, and K. Staden,
+
+Geometric construction for Ramsey-Tur\'{a}n theory
+
+. arXiv:2103.10423 (2021).

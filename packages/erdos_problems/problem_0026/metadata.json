@@ -1,0 +1,19 @@
+{
+  "number": "26",
+  "prize": "no",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2025-12-28"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-11-25"
+  },
+  "tags": [
+    "number theory",
+    "divisors"
+  ]
+}

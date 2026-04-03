@@ -1,0 +1,21 @@
+Erd&#337;s Problems
+
+For any permutation $\pi\in S_n$ of $\{1,\ldots,n\}$ let $S(\pi)$ count the number of distinct consecutive sums, that is, sums of the shape $\sum_{u\leq i\leq v}\pi(i)$. Is it true that\[S(\pi) = o(n^2)\]for all $\pi\in S_n$?
+
+It is easy to see that $S(\iota)=o(n^2)$ if $\iota$ denotes the identity permutation. Motivated by this, Erd\H{o}s asked if this remains true for all permutations.
+
+The first counterexample was provided by Hegyv\'{a}ri \cite{He86}, who constructed a permutation with $S(\pi) \geq (1/18+o(1))n^2$. In fact this conjecture is extremely false, as shown by Konieczny \cite{Ko15}, who both constructs an explicit permutation with $S(\pi) \geq n^2/4$, and also shows that for a random permutation we have\[S(\pi)\sim \frac{1+e^{-2}}{4}n^2.\]It is natural to further then ask about the behaviour of $f(n)=\max_{\pi\in S_n}S(\pi)$. Konieczny \cite{Ko15} proves\[(0.286\cdots)n^2\leq f(n) \leq (0.446\cdots)n^2.\]One can also ask about $g(n)=\min S(\pi)$. Konieczny shows $g(n) \gg n^{3/2}$, and it may be true that $g(n)\geq n^{2-o(1)}$, or even $g(n) \gg S(\iota)$.
+
+See also and .
+
+[He86] Hegyv\'ari, N.,
+
+On consecutive sums in sequences
+
+. Acta Math. Hungar. (1986), 193--200.
+
+[Ko15] Konieczny, J.,
+
+On consecutive sums in permutations
+
+. arXiv:1504.07156 (2015).

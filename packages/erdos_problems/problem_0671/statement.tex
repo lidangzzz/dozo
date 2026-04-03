@@ -1,0 +1,19 @@
+Given $a_{i}^n\in [-1,1]$ for all $1\leq i\leq n<\infty$ we define $p_{i}^n$ as the unique polynomial of degree $n-1$ such that $p_{i}^n(a_{i}^n)=1$ and $p_{i}^n(a_{i'}^n)=0$ if $1\leq i'\leq n$ with $i\neq i'$. We similarly define\[\mathcal{L}^nf(x) = \sum_{1\leq i\leq n}f(a_i^n)p_i^n(x),\]the unique polynomial of degree $n-1$ which agrees with $f$ on $a_i^n$ for $1\leq i\leq n$ (that is, the sequence of Lagrange interpolation polynomials).
+
+Is there such a sequence of $a_i^n$ such that for every continuous $f:[-1,1]\to \mathbb{R}$ there exists some $x\in [-1,1]$ where\[\limsup_{n\to \infty} \sum_{1\leq i\leq n}\lvert p_{i}^n(x)\rvert=\infty\]and yet\[\mathcal{L}^nf(x) \to f(x)?\]Is there such a sequence such that\[\limsup_{n\to \infty} \sum_{1\leq i\leq n}\lvert p_{i}^n(x)\rvert=\infty\]for every $x\in [-1,1]$ and yet for every continuous $f:[-1,1]\to \mathbb{R}$ there exists $x\in [-1,1]$ with\[\mathcal{L}^nf(x) \to f(x)?\]
+
+Bernstein \cite{Be31} proved that for any choice of $a_i^n$ there exists $x_0\in [-1,1]$ such that\[\limsup_{n\to \infty} \sum_{1\leq i\leq n}\lvert p_{i}^n(x)\rvert=\infty.\]ErdHös and V\'{e}rtesi \cite{ErVe80} proved that for any choice of $a_i^n$ there exists a continuous $f:[-1,1]\to \mathbb{R}$ such that\[\limsup_{n\to \infty} \lvert \mathcal{L}^nf(x)\rvert=\infty\]for almost all $x\in [-1,1]$.
+
+[Be31] S. Bernstein,
+
+Sur la limitation des valeurs d'un polynome $P_n(x)$ de degr\'{e} n sur tout un segment par ses valeurs en $(n+1)$ points du segment
+
+. Izv. Akad. Nauk. SSSR (1931), 1025-1050.
+
+[ErVe80] ErdHös, P. and V\'{e}rtesi, P.,
+
+On the almost everywhere divergence of Lagrange
+
+interpolatory polynomials for arbitrary system of nodes
+
+. Acta Math. Acad. Sci. Hungar. (1980), 71-89.

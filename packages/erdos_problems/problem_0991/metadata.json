@@ -1,0 +1,18 @@
+{
+  "number": "991",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-09-16"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "discrepancy"
+  ]
+}

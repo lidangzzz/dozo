@@ -1,0 +1,19 @@
+{
+  "number": "497",
+  "prize": "no",
+  "status": {
+    "state": "solved (Lean)",
+    "last_update": "2026-02-04"
+  },
+  "oeis": [
+    "A000372"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Dedekind's problem",
+  "tags": [
+    "combinatorics"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": "1038",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-09-15"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "analysis"
+  ]
+}

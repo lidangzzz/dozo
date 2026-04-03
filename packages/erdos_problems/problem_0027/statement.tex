@@ -1,0 +1,29 @@
+Erd&#337;s Problems
+
+An $\epsilon$-almost covering system is a set of congruences $a_i\pmod{n_i}$ for distinct moduli $n_1&lt;\ldots&lt;n_k$ such that the density of those integers which satisfy none of them is $\leq \epsilon$.
+
+Is there a constant $C&gt;1$ such that for every $\epsilon&#62;0$ and $N\geq 1$ there is an $\epsilon$-almost covering system with $N\leq n_1&#60;\cdots &#60;n_k\leq CN$?
+
+By a simple averaging argument the set of moduli $[m_1,m_2]\cap \mathbb{N}$ has a choice of residue classes which form an $\epsilon(m_1,m_2)$-almost covering system with\[\epsilon(m_1,m_2)=\prod_{m_1\leq m\leq m_2}(1-1/m).\]A $0$-covering system is just a covering system, and so by Hough \cite{Ho15} these only exist for $n_1&#60;10^{18}$ (now $&#60;616000$ thanks to \cite{BBMST22}).
+
+The answer is no, as proved by Filaseta, Ford, Konyagin, Pomerance, and Yu \cite{FFKPY07}, who (among other results) prove that if\[1&#60; C \leq N^{\frac{\log\log\log N}{4\log\log N}}\]then, for any $N\leq n_1&#60;\cdots&#60; n_k\leq CN$, the density of integers not covered for any fixed choice of residue classes is at least\[(1-o(1))\prod_{i}(1-1/n_i)\](and this density is achieved for some choice of residue classes as above).
+
+[BBMST22] Balister, Paul and Bollob\'{a}s, B\'{e}la and Morris, Robert
+
+and Sahasrabudhe, Julian and Tiba, Marius,
+
+On the Erd\H{o}s covering problem: the density of the uncovered set
+
+. Invent. Math. (2022), 377-414.
+
+[FFKPY07] Filaseta, Michael and Ford, Kevin and Konyagin, Sergei and Pomerance, Carl and Yu, Gang,
+
+Sieving by large integers and covering systems of congruences
+
+. J. Amer. Math. Soc. (2007), 495-517.
+
+[Ho15] Hough, Bob,
+
+Solution of the minimum modulus problem for covering systems
+
+. Ann. of Math. (2) (2015), 361-382.

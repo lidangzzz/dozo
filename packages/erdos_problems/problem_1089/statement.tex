@@ -1,0 +1,11 @@
+Let $g_d(n)$ be minimal such that every collection of $g_d(n)$ points in $\mathbb{R}^d$ determines at least $n$ many distinct distances. Estimate $g_d(n)$. In particular, does\[\lim_{d\to \infty}\frac{g_d(n)}{d^{n-1}}\]exist?
+
+A question of Kelly. ErdHös \cite{Er75f} writes it is 'easy' to see that $g_d(n)\gg d^{n-1}$. ErdHös and Straus proved (in unpublished work mentioned in \cite{Er75f}) that\[g_d(n) \leq c^{d^{1-b_n}}\]for some constants $c>0$ and $b_n>0$.It is trivial that $g_1(3)=4$, and easy to see that $g_2(3)=6$. Croft \cite{Cr62} proved $g_3(3)=7$. The vertices of a $d$-dimensional cube demonstrate that\[g_d(d+1)>2^d.\]The function $g_d(n)$ is essentially the inverse of the function $f_d(n)$ considered in - with our definitions, $g_d(n)>m$ if and only if $f_d(m)<n$. The emphasis in this problem is, however, on the behaviour for fixed $n$ as $d\to\infty$.It is known that, for $n\geq 2$,\[\binom{d+1}{n-1}+1\leq g_d(n) \leq \binom{d+n-1}{n-1}+1,\]the lower bound due to Aletheia \cite{Fe26} (a generalisation of the construction in ), and the upper bound due to Bannai, Bannai, and Stanton \cite{BBS83},whence, for $n\geq 2$,\[\lim_{d\to \infty}\frac{g_d(n)}{d^{n-1}}=\frac{1}{(n-1)!}.\]The behaviour of $g_d(3)$ is the focus of .
+
+[BBS83] Bannai, Eiichi and Bannai, Etsuko and Stanton, Dennis, An upper bound for the cardinality of an {$s$}-distance subsetin real Euclidean space. II. Combinatorica (1983), 147-152.
+
+[Cr62] Croft, H. T., $9$-point and $7$-point configurations in $3$-space. Proc. London Math. Soc. (3) (1962), 400-424.
+
+[Er75f] ErdHös, Paul, On some problems of elementary and combinatorial geometry. Ann. Mat. Pura Appl. (4) (1975), 99-108.
+
+[Fe26] T. Feng et al, Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the ErdHös Problems. arXiv:2601.22401 (2026).

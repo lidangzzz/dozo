@@ -1,0 +1,43 @@
+Erd&#337;s Problems
+
+Let $A$ be a finite set of integers. Is it true that for every $\epsilon&#62;0$\[\max( \lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon \lvert A\rvert^{2-\epsilon}?\]
+
+The sum-product problem. Erd\H{o}s and Szemer\'{e}di \cite{ErSz83} proved a lower bound of $\lvert A\rvert^{1+c}$ for some constant $c&gt;0$, and an upper bound of\[\lvert A\rvert^2 \exp\left(-c\frac{\log\lvert A\rvert}{\log\log \lvert A\rvert}\right)\]for some constant $c&gt;0$. The lower bound has been improved a number of times. The current record is\[\max( \lvert A+A\rvert,\lvert AA\rvert)\gg\lvert A\rvert^{\frac{1962}{1469}-o(1)}\]due to Cushman \cite{Cu25} (note $1962/1469=1.3356\cdots$). A complete history of sum-product bounds can be found .
+
+There is likely nothing special about the integers in this question, and indeed Erd\H{o}s and Szemer\'{e}di also ask a similar question about finite sets of real or complex numbers. The current best bound for sets of reals is the same bound of Bloom above. The best bound for complex numbers is\[\max( \lvert A+A\rvert,\lvert AA\rvert)\gg\lvert A\rvert^{\frac{4}{3}+c}\]for some absolute constant $c&gt;0$, due to Basit and Lund \cite{BaLu19}.
+
+One can in general ask this question in any setting where addition and multiplication are defined (once one avoids any trivial obstructions such as zero divisors or finite subfields). For example, it makes sense for subsets of finite fields. The current record is that there exists $c&gt;0$ such that if $A\subseteq \mathbb{F}_p$ with $\lvert A\rvert &lt;p^{c}$ then\[\max( \lvert A+A\rvert,\lvert AA\rvert)\gg\lvert A\rvert^{\frac{5}{4}+o(1)},\]due to Mohammadi and Stevens \cite{MoSt23}.
+
+There is also a natural generalisation to higher-fold sum and product sets. For example, in \cite{ErSz83} (and in \cite{Er91}) Erd\H{o}s and Szemer\'{e}di also conjecture that for any $m\geq 2$ and finite set of integers $A$\[\max( \lvert mA\rvert,\lvert A^m\rvert)\gg \lvert A\rvert^{m-o(1)}.\]See for more on this generalisation and for a stronger form of the original conjecture. See also for a special case.
+
+[BaLu19] Basit, Abdul and Lund, Ben,
+
+An improved sum-product bound for quaternions
+
+. SIAM J. Discrete Math. (2019), 1044--1060.
+
+[Cu25] A. Cushman,
+
+A Note on the Sum-Product Problem and the Convex Sumset Problem
+
+. arXiv:2512.13849 (2025).
+
+[Er91] Erd\"{o}s, P.,
+
+Problems and results in combinatorial analysis and combinatorial number theory
+
+. Graph theory, combinatorics, and applications, Vol. 1 (Kalamazoo, MI, 1988) (1991), 397-406.
+
+[ErSz83] Erd\H{o}s, P. and Szemer\'{e}di, E.,
+
+On sums and products of integers
+
+. Studies in pure mathematics (1983), 213-218.
+
+[MoSt23] Mohammadi, Ali and Stevens, Sophie,
+
+Attaining the exponent 5/4 for the sum-product problem in
+
+finite fields
+
+. Int. Math. Res. Not. IMRN (2023), 3516--3532.

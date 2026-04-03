@@ -1,0 +1,18 @@
+{
+  "number": "1077",
+  "prize": "no",
+  "status": {
+    "state": "disproved",
+    "last_update": "2025-12-29"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-10-17"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "graph theory"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "number": "140",
+  "prize": "$500",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A003002"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+  ]
+}

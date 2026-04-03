@@ -1,0 +1,19 @@
+{
+  "number": "283",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A380791"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-11-06"
+  },
+  "tags": [
+    "number theory",
+    "unit fractions"
+  ]
+}

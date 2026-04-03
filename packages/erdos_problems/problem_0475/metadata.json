@@ -1,0 +1,19 @@
+{
+  "number": "475",
+  "prize": "no",
+  "status": {
+    "state": "decidable",
+    "last_update": "2026-02-23"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "additive combinatorics"
+  ]
+}

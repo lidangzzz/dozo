@@ -1,0 +1,21 @@
+Erd&#337;s Problems
+
+Let $k\geq 2$. Is there an integer $n_k$ such that, if $D=\{ 1&#60;d&#60;n_k : d\mid n_k\}$, then for any $k$-colouring of $D$ there is a monochromatic subset $D'\subseteq D$ such that $\sum_{d\in D'}\frac{1}{d}=1$?
+
+This follows from the colouring result of Croot \cite{Cr03}. Croot's result allows for $n_k \leq e^{C^k}$ for some constant $C&#62;1$ (simply taking $n_k$ to be the lowest common multiple of some interval $[1,C^k]$). Sawhney has observed that there is also a doubly exponential lower bound, and hence this bound is essentially sharp.
+
+Indeed, we must trivially have $\sum_{d|n_k}1/d \geq k$, or else there is a greedy colouring as a counterexample. Since $\prod_{p}(1+1/p^2)$ is finite we must have $\prod_{p|n_k}(1+1/p)\gg k$. To achieve the minimal $\prod_{p|n_k}p$ we take the product of primes up to $T$ where $\prod_{p\leq T}(1+1/p)\gg k$; by Mertens theorems this implies $T\geq C^{k}$ for some constant $C&#62;1$, and hence $n_k\geq \prod_{p\mid n_k}p\geq \exp(cC^k)$ for some $c&#62;0$.
+
+The existence of such an $n_k$ is mentioned in problem B2 of Guy's collection \cite{Gu04}.
+
+[Cr03] Croot, III, Ernest S.,
+
+On a coloring conjecture about unit fractions
+
+. Ann. of Math. (2) (2003), 545-556.
+
+[Gu04] Guy, Richard K.,
+
+Unsolved problems in number theory
+
+. (2004), xviii+437.

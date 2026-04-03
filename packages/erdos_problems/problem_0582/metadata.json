@@ -1,0 +1,19 @@
+{
+  "number": "582",
+  "prize": "$100",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-02-05"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "graph theory",
+    "ramsey theory"
+  ]
+}

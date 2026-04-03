@@ -1,0 +1,19 @@
+{
+  "number": "56",
+  "prize": "$10",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2025-11-26"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "intersecting family"
+  ]
+}

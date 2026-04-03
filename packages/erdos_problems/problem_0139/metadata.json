@@ -1,0 +1,23 @@
+{
+  "number": "139",
+  "prize": "$1000",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A003002",
+    "A003003",
+    "A003004",
+    "A003005"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Szemer\u00e9di's theorem",
+  "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+  ]
+}

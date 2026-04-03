@@ -1,0 +1,18 @@
+{
+  "number": "426",
+  "prize": "$25",
+  "status": {
+    "state": "disproved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "graph theory"
+  ]
+}

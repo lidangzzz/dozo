@@ -1,0 +1,20 @@
+{
+  "number": "982",
+  "prize": "no",
+  "status": {
+    "state": "falsifiable",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A004526"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-11-13"
+  },
+  "tags": [
+    "geometry",
+    "convex",
+    "distances"
+  ]
+}

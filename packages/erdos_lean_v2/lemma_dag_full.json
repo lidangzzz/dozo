@@ -1,0 +1,682 @@
+{
+  "name": "Erdos40_Lemma_DAG",
+  "description": "Complete lemma dependency graph for Erdos Problem #40",
+  "status": "OPEN",
+  "vertices": [
+    {
+      "id": "L0.1",
+      "name": "sumset_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L0.2",
+      "name": "count_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L0.3",
+      "name": "convolution_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L0.4",
+      "name": "TendsToInfinity_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L0.5",
+      "name": "EventuallyPositive_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L0.6",
+      "name": "ErdosDensity_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L0.7",
+      "name": "UnboundedConvolution_def",
+      "type": "definition",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.1",
+      "name": "sumset_comm",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.2",
+      "name": "sumset_assoc",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.3",
+      "name": "sumset_empty",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.4",
+      "name": "sumset_singleton",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.5",
+      "name": "sumset_subset_left",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.6",
+      "name": "sumset_subset_right",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L1.7",
+      "name": "sumset_finite_of_finite",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": true
+    },
+    {
+      "id": "L1.8",
+      "name": "sumset_Icc_card",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L2.1",
+      "name": "count_empty",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L2.2",
+      "name": "count_mono",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": true
+    },
+    {
+      "id": "L2.3",
+      "name": "count_le_N",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": true
+    },
+    {
+      "id": "L2.4",
+      "name": "count_union_le",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": true
+    },
+    {
+      "id": "L2.5",
+      "name": "count_Icc",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": true
+    },
+    {
+      "id": "L2.6",
+      "name": "count_add_set",
+      "type": "lemma",
+      "difficulty": 3,
+      "proven": false
+    },
+    {
+      "id": "L3.1",
+      "name": "convolution_nonneg",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L3.2",
+      "name": "convolution_zero",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L3.3",
+      "name": "convolution_double",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": true
+    },
+    {
+      "id": "L3.4",
+      "name": "convolution_sum_eq_square",
+      "type": "lemma",
+      "difficulty": 3,
+      "proven": false
+    },
+    {
+      "id": "L3.5",
+      "name": "convolution_support_bound",
+      "type": "lemma",
+      "difficulty": 3,
+      "proven": false
+    },
+    {
+      "id": "L3.6",
+      "name": "convolution_cauchy_schwarz",
+      "type": "lemma",
+      "difficulty": 4,
+      "proven": false
+    },
+    {
+      "id": "L4.1",
+      "name": "sqrt_tendsto_infty",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L4.2",
+      "name": "id_tendsto_infty",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L4.3",
+      "name": "const_pos_eventually",
+      "type": "lemma",
+      "difficulty": 1,
+      "proven": true
+    },
+    {
+      "id": "L4.4",
+      "name": "mul_tendsto_infty",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L4.5",
+      "name": "div_tendsto_zero",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L4.6",
+      "name": "sqrt_over_g_tendsto_infty",
+      "type": "lemma",
+      "difficulty": 3,
+      "proven": false
+    },
+    {
+      "id": "L5.1",
+      "name": "density_empty_false",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L5.2",
+      "name": "density_implies_infinite",
+      "type": "lemma",
+      "difficulty": 2,
+      "proven": false
+    },
+    {
+      "id": "L5.3",
+      "name": "density_ap_false",
+      "type": "lemma",
+      "difficulty": 3,
+      "proven": false
+    },
+    {
+      "id": "L5.4",
+      "name": "density_growth_bound",
+      "type": "lemma",
+      "difficulty": 3,
+      "proven": false
+    },
+    {
+      "id": "L6.1",
+      "name": "plunnecke_basic",
+      "type": "theorem",
+      "difficulty": 8,
+      "proven": false
+    },
+    {
+      "id": "L6.2",
+      "name": "plunnecke_sumset_growth",
+      "type": "theorem",
+      "difficulty": 9,
+      "proven": false
+    },
+    {
+      "id": "L6.3",
+      "name": "ruzsa_triangle",
+      "type": "theorem",
+      "difficulty": 8,
+      "proven": false
+    },
+    {
+      "id": "L6.4",
+      "name": "ruzsa_covering",
+      "type": "theorem",
+      "difficulty": 9,
+      "proven": false
+    },
+    {
+      "id": "L7.1",
+      "name": "freiman_3k4",
+      "type": "theorem",
+      "difficulty": 10,
+      "proven": false
+    },
+    {
+      "id": "L7.2",
+      "name": "freiman_general",
+      "type": "theorem",
+      "difficulty": 10,
+      "proven": false
+    },
+    {
+      "id": "L7.3",
+      "name": "structure_GAP",
+      "type": "theorem",
+      "difficulty": 9,
+      "proven": false
+    },
+    {
+      "id": "L7.4",
+      "name": "bounded_doubling_structure",
+      "type": "theorem",
+      "difficulty": 9,
+      "proven": false
+    },
+    {
+      "id": "L8.1",
+      "name": "bounded_convolution_small_sumset",
+      "type": "lemma",
+      "difficulty": 5,
+      "proven": false
+    },
+    {
+      "id": "L8.2",
+      "name": "small_sumset_implies_structure",
+      "type": "lemma",
+      "difficulty": 7,
+      "proven": false
+    },
+    {
+      "id": "L8.3",
+      "name": "structure_implies_low_density",
+      "type": "lemma",
+      "difficulty": 6,
+      "proven": false
+    },
+    {
+      "id": "L8.4",
+      "name": "density_contradiction",
+      "type": "lemma",
+      "difficulty": 5,
+      "proven": false
+    },
+    {
+      "id": "L9.1",
+      "name": "key_lemma_unbounded",
+      "type": "theorem",
+      "difficulty": 10,
+      "proven": false
+    },
+    {
+      "id": "T0",
+      "name": "erdos_40_main",
+      "type": "theorem",
+      "difficulty": 10,
+      "proven": false
+    }
+  ],
+  "edges": [
+    [
+      "L1.1",
+      "L0.1"
+    ],
+    [
+      "L1.2",
+      "L0.1"
+    ],
+    [
+      "L1.3",
+      "L0.1"
+    ],
+    [
+      "L1.4",
+      "L0.1"
+    ],
+    [
+      "L1.5",
+      "L0.1"
+    ],
+    [
+      "L1.6",
+      "L0.1"
+    ],
+    [
+      "L1.7",
+      "L0.1"
+    ],
+    [
+      "L1.7",
+      "L1.1"
+    ],
+    [
+      "L1.8",
+      "L0.1"
+    ],
+    [
+      "L1.8",
+      "L1.7"
+    ],
+    [
+      "L2.1",
+      "L0.2"
+    ],
+    [
+      "L2.2",
+      "L0.2"
+    ],
+    [
+      "L2.3",
+      "L0.2"
+    ],
+    [
+      "L2.4",
+      "L0.2"
+    ],
+    [
+      "L2.4",
+      "L2.2"
+    ],
+    [
+      "L2.5",
+      "L0.2"
+    ],
+    [
+      "L2.6",
+      "L0.2"
+    ],
+    [
+      "L2.6",
+      "L0.1"
+    ],
+    [
+      "L3.1",
+      "L0.3"
+    ],
+    [
+      "L3.2",
+      "L0.3"
+    ],
+    [
+      "L3.3",
+      "L0.3"
+    ],
+    [
+      "L3.4",
+      "L0.3"
+    ],
+    [
+      "L3.4",
+      "L3.1"
+    ],
+    [
+      "L3.5",
+      "L0.3"
+    ],
+    [
+      "L3.5",
+      "L3.4"
+    ],
+    [
+      "L3.6",
+      "L0.3"
+    ],
+    [
+      "L3.6",
+      "L3.4"
+    ],
+    [
+      "L4.1",
+      "L0.4"
+    ],
+    [
+      "L4.2",
+      "L0.4"
+    ],
+    [
+      "L4.3",
+      "L0.5"
+    ],
+    [
+      "L4.4",
+      "L0.4"
+    ],
+    [
+      "L4.4",
+      "L4.1"
+    ],
+    [
+      "L4.4",
+      "L4.2"
+    ],
+    [
+      "L4.5",
+      "L0.4"
+    ],
+    [
+      "L4.5",
+      "L4.1"
+    ],
+    [
+      "L4.6",
+      "L0.4"
+    ],
+    [
+      "L4.6",
+      "L4.1"
+    ],
+    [
+      "L5.1",
+      "L0.6"
+    ],
+    [
+      "L5.2",
+      "L0.6"
+    ],
+    [
+      "L5.2",
+      "L2.3"
+    ],
+    [
+      "L5.3",
+      "L0.6"
+    ],
+    [
+      "L5.3",
+      "L2.5"
+    ],
+    [
+      "L5.4",
+      "L0.6"
+    ],
+    [
+      "L5.4",
+      "L4.6"
+    ],
+    [
+      "L6.1",
+      "L0.1"
+    ],
+    [
+      "L6.1",
+      "L1.7"
+    ],
+    [
+      "L6.2",
+      "L6.1"
+    ],
+    [
+      "L6.2",
+      "L0.1"
+    ],
+    [
+      "L6.3",
+      "L0.1"
+    ],
+    [
+      "L6.3",
+      "L6.1"
+    ],
+    [
+      "L6.4",
+      "L6.1"
+    ],
+    [
+      "L6.4",
+      "L6.3"
+    ],
+    [
+      "L7.1",
+      "L6.1"
+    ],
+    [
+      "L7.1",
+      "L6.3"
+    ],
+    [
+      "L7.2",
+      "L7.1"
+    ],
+    [
+      "L7.3",
+      "L7.2"
+    ],
+    [
+      "L7.4",
+      "L7.3"
+    ],
+    [
+      "L7.4",
+      "L6.2"
+    ],
+    [
+      "L8.1",
+      "L0.3"
+    ],
+    [
+      "L8.1",
+      "L3.6"
+    ],
+    [
+      "L8.1",
+      "L3.5"
+    ],
+    [
+      "L8.2",
+      "L8.1"
+    ],
+    [
+      "L8.2",
+      "L6.2"
+    ],
+    [
+      "L8.2",
+      "L7.4"
+    ],
+    [
+      "L8.3",
+      "L8.2"
+    ],
+    [
+      "L8.3",
+      "L7.3"
+    ],
+    [
+      "L8.3",
+      "L5.3"
+    ],
+    [
+      "L8.4",
+      "L8.3"
+    ],
+    [
+      "L8.4",
+      "L5.4"
+    ],
+    [
+      "L8.4",
+      "L0.6"
+    ],
+    [
+      "L9.1",
+      "L8.1"
+    ],
+    [
+      "L9.1",
+      "L8.4"
+    ],
+    [
+      "T0",
+      "L9.1"
+    ],
+    [
+      "T0",
+      "L0.7"
+    ],
+    [
+      "T0",
+      "L0.6"
+    ]
+  ],
+  "layers": {
+    "L0": "Definitions",
+    "L1": "Sumset Properties",
+    "L2": "Count Function",
+    "L3": "Convolution",
+    "L4": "Asymptotic Analysis",
+    "L5": "Density Conditions",
+    "L6": "Plunnecke-Ruzsa",
+    "L7": "Structure Theorems",
+    "L8": "Key Implications",
+    "L9": "Main Lemma",
+    "T0": "Main Theorem"
+  },
+  "proven_count": 23,
+  "total_count": 51,
+  "completion_percentage": 45.1
+}

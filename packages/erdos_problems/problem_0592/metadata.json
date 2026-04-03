@@ -1,0 +1,19 @@
+{
+  "number": "592",
+  "prize": "$1000",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "set theory",
+    "ramsey theory"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": "429",
+  "prize": "no",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2026-01-29"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory"
+  ]
+}

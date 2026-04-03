@@ -1,0 +1,18 @@
+{
+  "number": "1041",
+  "prize": "no",
+  "status": {
+    "state": "falsifiable",
+    "last_update": "2025-09-15"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-11-26"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "analysis"
+  ]
+}

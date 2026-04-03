@@ -1,0 +1,19 @@
+{
+  "number": "1105",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2026-02-01"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-18"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "tags": [
+    "graph theory",
+    "ramsey theory"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": "1004",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-09-07"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-10"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "tags": [
+    "number theory"
+  ]
+}

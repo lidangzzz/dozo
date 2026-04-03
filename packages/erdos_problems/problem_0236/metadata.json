@@ -1,0 +1,20 @@
+{
+  "number": "236",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A039669",
+    "A109925"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "primes"
+  ]
+}

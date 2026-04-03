@@ -1,0 +1,5 @@
+Given a random walk $s_0,s_1,\ldots$ in $\mathbb{Z}^2$, starting at the origin, let $f_k(x)$ count the number of $0\leq l\leq k$ such that $s_l=x$.Let\[F(k)=\{ x: f_k(x) = \max_y f_k(y)\}\]be the set of 'favourite values'. Is it true that\[\left\lvert \bigcup_{k\leq n}F(k)\right\rvert \leq (\log n)^{O(1)}\]almost surely, for all but finitely many $n$?
+
+A problem of ErdHös and R\'{e}v\'{e}sz. This is true: almost surely\[\left\lvert \bigcup_{k\leq n}F(k)\right\rvert \ll (\log n)^{2},\]which follows from the fact that almost surely $\lvert F(n)\rvert \leq 3$ for all large $n$ (see ) and the result of ErdHös and Taylor \cite{ErTa60} that, if $T_n$ is the maximum number of visits of a random walk by time $n$ to any fixed point then\[T_n \ll (\log n)^2.\]
+
+[ErTa60] Erd\H os, P. and Taylor, S. J., Some problems concerning the structure of random walk paths. Acta Math. Acad. Sci. Hungar. (1960), 137--162. (unbound insert).

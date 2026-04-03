@@ -1,0 +1,20 @@
+{
+  "number": "1113",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-12-28"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-28"
+  },
+  "comments": "Sierpinski numbers",
+  "oeis": [
+    "A076336"
+  ],
+  "tags": [
+    "number theory",
+    "covering systems"
+  ]
+}

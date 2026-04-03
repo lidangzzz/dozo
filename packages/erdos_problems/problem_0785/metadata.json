@@ -1,0 +1,19 @@
+{
+  "number": "785",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-03-06"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "exact additive complements",
+  "tags": [
+    "additive combinatorics"
+  ]
+}

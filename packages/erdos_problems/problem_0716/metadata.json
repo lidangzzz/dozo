@@ -1,0 +1,20 @@
+{
+  "number": "716",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Ruzsa-Szemer\u00e9di problem",
+  "tags": [
+    "graph theory",
+    "hypergraphs"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": "1036",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-01-20"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-10"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "tags": [
+    "graph theory"
+  ]
+}

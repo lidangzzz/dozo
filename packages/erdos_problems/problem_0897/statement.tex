@@ -1,0 +1,27 @@
+Let $f(n)$ be an additive function (so that $f(ab)=f(a)+f(b)$ if $(a,b)=1$) such that\[\limsup_{p,k}\frac{f(p^k)}{\log p^k}=\infty.\]Is it true that\[\limsup_n \frac{f(n+1)-f(n)}{\log n}=\infty?\]Or perhaps even\[\limsup_n \frac{f(n+1)}{f(n)}=\infty?\]
+
+A conjecture of Erd\H{o}s and Wirsing. Wirsing \cite{Wi70} proved (see
+
+) that if $\lvert f(n+1)-f(n)\rvert \leq C$ then $f(n)=c\log n+O(1)$ for some constant $c$.
+
+Erd\H{o}s suggested that for simplicity one might first assume that $f(p^k)=f(p)$ or $f(p^k)=kf(p)$.
+
+The answer to both questions is no, and in fact the $\limsup$ can be $0$ - a simple counterexample is to take $f(q)=g(q)\log q$ for some sufficiently slowly growing function $g$, for all prime powers $q$. This construction appears to have first appeared in the literature in a paper of Wirsing \cite{Wi81}, although Wirsing credits this observation to Erd\H{o}s.
+
+For more related literature see the comment by Tao.
+
+References
+
+[Wi70] Wirsing, E.,
+
+A characterization of $\log n$ as an additive arthemetic function
+
+. Symposia Math. (1970), 45-47.
+
+[Wi81] Wirsing, E.,
+
+Additive and completely additive functions with restricted
+
+growth
+
+.  (1981), 231--280.

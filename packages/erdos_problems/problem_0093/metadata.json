@@ -1,0 +1,20 @@
+{
+  "number": "93",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2025-02-17"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "geometry",
+    "convex",
+    "distances"
+  ]
+}

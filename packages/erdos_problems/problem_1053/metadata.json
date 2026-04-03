@@ -1,0 +1,19 @@
+{
+  "number": "1053",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-09-28"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-28"
+  },
+  "oeis": [
+    "A007539"
+  ],
+  "comments": "multiply perfect numbers",
+  "tags": [
+    "number theory"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "number": "728",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-01-05"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-10-14"
+  },
+  "tags": [
+    "number theory",
+    "factorials"
+  ]
+}

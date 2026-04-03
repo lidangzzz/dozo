@@ -1,0 +1,206 @@
+{
+  "graph_type": "DAG",
+  "problem": "Erdos Problem #40",
+  "root": "MAIN_THEOREM",
+  "vertices": [
+    {
+      "id": "MAIN_THEOREM",
+      "type": "theorem",
+      "statement": "For g(N) → ∞, if |A ∩ [1,N]| >> N^(1/2)/g(N), then limsup (1_A * 1_A)(n) = ∞",
+      "description": "The main theorem to prove - Erdos Problem #40"
+    },
+    {
+      "id": "PROP_CONTRADICTION",
+      "type": "proposition",
+      "statement": "The assumption limsup < ∞ leads to a contradiction",
+      "description": "Core proof strategy: proof by contradiction"
+    },
+    {
+      "id": "PROP_I",
+      "type": "proposition",
+      "statement": "If limsup (1_A * 1_A)(n) < ∞, then |A ∩ [1,N]| ≫ N^(1/2)",
+      "description": "Bounded limsup implies high density"
+    },
+    {
+      "id": "PROP_II",
+      "type": "proposition",
+      "statement": "By hypothesis, |A ∩ [1,N]| ≫ N^(1/2)/g(N) where g(N) → ∞",
+      "description": "The given density condition"
+    },
+    {
+      "id": "PROP_III",
+      "type": "proposition",
+      "statement": "N^(1/2)/g(N) = o(N^(1/2)) when g(N) → ∞",
+      "description": "Asymptotic comparison"
+    },
+    {
+      "id": "LEMMA_LIMSUP_FINITE",
+      "type": "lemma",
+      "statement": "If limsup f(n) = L < ∞, then ∃N₀ such that f(n) ≤ L+ε for all n ≥ N₀",
+      "description": "Finite limsup implies eventual uniform bound"
+    },
+    {
+      "id": "LEMMA_UNIFORM_BOUND",
+      "type": "lemma",
+      "statement": "If limsup (1_A * 1_A)(n) < ∞, then ∃M ∀n: (1_A * 1_A)(n) ≤ M",
+      "description": "Bounded limsup gives uniform bound on convolution"
+    },
+    {
+      "id": "LEMMA_BOUNDED_REPRESENTATIONS",
+      "type": "lemma",
+      "statement": "If (1_A * 1_A)(n) ≤ M ∀n, then each integer has at most M representations as a+a' with a,a' ∈ A",
+      "description": "Uniform bound means bounded representation multiplicity"
+    },
+    {
+      "id": "LEMMA_DENSITY_THRESHOLD",
+      "type": "lemma",
+      "statement": "If each integer has O(1) representations in A+A, then |A ∩ [1,N]| ≫ N^(1/2)",
+      "description": "Erdős's essential component theorem"
+    },
+    {
+      "id": "LEMMA_SUM_PAIRS",
+      "type": "lemma",
+      "statement": "Σ_{n≤2N} (1_A * 1_A)(n) = |{(a,a') ∈ A² : a+a' ≤ 2N}|",
+      "description": "Double counting identity"
+    },
+    {
+      "id": "LEMMA_PAIRS_BOUND",
+      "type": "lemma",
+      "statement": "|{(a,a') ∈ A_N² : a+a' ≤ 2N}| = |A_N|²",
+      "description": "All pairs from A_N satisfy the sum constraint"
+    },
+    {
+      "id": "LEMMA_SUPPORT_SIZE",
+      "type": "lemma",
+      "statement": "For A ⊆ [1,N], |A+A| ≤ 2N-1",
+      "description": "Support size bound"
+    },
+    {
+      "id": "LEMMA_MAX_AVERAGE",
+      "type": "lemma",
+      "statement": "For non-negative a₁,...,a_m: max a_i ≥ (1/m) Σ a_i",
+      "description": "Maximum is at least the average"
+    },
+    {
+      "id": "LEMMA_MAX_CONVOLUTION",
+      "type": "lemma",
+      "statement": "max_n (1_A * 1_A)(n) ≥ |A_N|²/|A_N + A_N| ≥ |A_N|²/(2N)",
+      "description": "Lower bound on maximum convolution"
+    },
+    {
+      "id": "LEMMA_GROWTH_IMPLIES_SMALL",
+      "type": "lemma",
+      "statement": "If g(N) → ∞, then N^(1/2)/g(N) = o(N^(1/2))",
+      "description": "Division by growing function gives smaller order"
+    },
+    {
+      "id": "LEMMA_CONTRADICTION_FORM",
+      "type": "lemma",
+      "statement": "≫ N^(1/2) and ≫ N^(1/2)/g(N) with g(N)→∞ are incompatible",
+      "description": "The two density bounds contradict"
+    },
+    {
+      "id": "DEF_LIMSUP",
+      "type": "definition",
+      "statement": "limsup f(n) = lim_{N→∞} sup_{n≥N} f(n)",
+      "description": "Definition of limsup"
+    },
+    {
+      "id": "DEF_CONVOLUTION",
+      "type": "definition",
+      "statement": "(1_A * 1_A)(n) = #{(a,a') ∈ A×A : a + a' = n}",
+      "description": "Definition of additive convolution"
+    },
+    {
+      "id": "DEF_SUMSET",
+      "type": "definition",
+      "statement": "A + B = {a + b : a ∈ A, b ∈ B}",
+      "description": "Definition of sumset"
+    },
+    {
+      "id": "AXIOM_PIGEONHOLE",
+      "type": "axiom",
+      "statement": "If m objects are placed into n boxes and m > n, then some box contains at least ⌈m/n⌉ objects",
+      "description": "Pigeonhole principle"
+    },
+    {
+      "id": "AXIOM_REAL_ANALYSIS",
+      "type": "axiom",
+      "statement": "Basic properties of limits and suprema in real analysis",
+      "description": "Foundational real analysis"
+    },
+    {
+      "id": "AXIOM_SET_THEORY",
+      "type": "axiom",
+      "statement": "Basic set operations and cardinality",
+      "description": "Foundational set theory"
+    }
+  ],
+  "edges": [
+    {"from": "PROP_CONTRADICTION", "to": "MAIN_THEOREM", "type": "proves"},
+    {"from": "PROP_I", "to": "PROP_CONTRADICTION", "type": "implies"},
+    {"from": "PROP_II", "to": "PROP_CONTRADICTION", "type": "contradicts"},
+    {"from": "PROP_III", "to": "PROP_CONTRADICTION", "type": "shows_incompatibility"},
+
+    {"from": "LEMMA_UNIFORM_BOUND", "to": "PROP_I", "type": "used_in"},
+    {"from": "LEMMA_DENSITY_THRESHOLD", "to": "PROP_I", "type": "used_in"},
+
+    {"from": "LEMMA_LIMSUP_FINITE", "to": "LEMMA_UNIFORM_BOUND", "type": "implies"},
+    {"from": "DEF_LIMSUP", "to": "LEMMA_LIMSUP_FINITE", "type": "definition_of"},
+
+    {"from": "DEF_CONVOLUTION", "to": "LEMMA_BOUNDED_REPRESENTATIONS", "type": "definition_of"},
+    {"from": "LEMMA_UNIFORM_BOUND", "to": "LEMMA_BOUNDED_REPRESENTATIONS", "type": "implies"},
+
+    {"from": "LEMMA_BOUNDED_REPRESENTATIONS", "to": "LEMMA_DENSITY_THRESHOLD", "type": "assumption"},
+    {"from": "LEMMA_SUM_PAIRS", "to": "LEMMA_DENSITY_THRESHOLD", "type": "used_in"},
+    {"from": "LEMMA_SUPPORT_SIZE", "to": "LEMMA_DENSITY_THRESHOLD", "type": "used_in"},
+    {"from": "AXIOM_PIGEONHOLE", "to": "LEMMA_DENSITY_THRESHOLD", "type": "foundation"},
+
+    {"from": "DEF_CONVOLUTION", "to": "LEMMA_SUM_PAIRS", "type": "definition_of"},
+    {"from": "AXIOM_SET_THEORY", "to": "LEMMA_SUM_PAIRS", "type": "foundation"},
+
+    {"from": "LEMMA_PAIRS_BOUND", "to": "LEMMA_SUM_PAIRS", "type": "simplifies"},
+
+    {"from": "DEF_SUMSET", "to": "LEMMA_SUPPORT_SIZE", "type": "definition_of"},
+    {"from": "AXIOM_SET_THEORY", "to": "LEMMA_SUPPORT_SIZE", "type": "foundation"},
+
+    {"from": "LEMMA_MAX_AVERAGE", "to": "LEMMA_MAX_CONVOLUTION", "type": "used_in"},
+    {"from": "LEMMA_SUM_PAIRS", "to": "LEMMA_MAX_CONVOLUTION", "type": "used_in"},
+    {"from": "LEMMA_SUPPORT_SIZE", "to": "LEMMA_MAX_CONVOLUTION", "type": "used_in"},
+
+    {"from": "LEMMA_GROWTH_IMPLIES_SMALL", "to": "PROP_III", "type": "proves"},
+    {"from": "AXIOM_REAL_ANALYSIS", "to": "LEMMA_GROWTH_IMPLIES_SMALL", "type": "foundation"},
+
+    {"from": "PROP_I", "to": "LEMMA_CONTRADICTION_FORM", "type": "first_part"},
+    {"from": "PROP_III", "to": "LEMMA_CONTRADICTION_FORM", "type": "second_part"},
+    {"from": "LEMMA_CONTRADICTION_FORM", "to": "PROP_CONTRADICTION", "type": "establishes"}
+  ],
+  "layers": {
+    "layer_0_axioms": ["AXIOM_PIGEONHOLE", "AXIOM_REAL_ANALYSIS", "AXIOM_SET_THEORY"],
+    "layer_1_definitions": ["DEF_LIMSUP", "DEF_CONVOLUTION", "DEF_SUMSET"],
+    "layer_2_basic_lemmas": ["LEMMA_LIMSUP_FINITE", "LEMMA_SUM_PAIRS", "LEMMA_PAIRS_BOUND", "LEMMA_SUPPORT_SIZE", "LEMMA_MAX_AVERAGE", "LEMMA_GROWTH_IMPLIES_SMALL"],
+    "layer_3_intermediate_lemmas": ["LEMMA_UNIFORM_BOUND", "LEMMA_BOUNDED_REPRESENTATIONS", "LEMMA_MAX_CONVOLUTION"],
+    "layer_4_key_lemmas": ["LEMMA_DENSITY_THRESHOLD", "LEMMA_CONTRADICTION_FORM"],
+    "layer_5_propositions": ["PROP_I", "PROP_II", "PROP_III"],
+    "layer_6_contradiction": ["PROP_CONTRADICTION"],
+    "layer_7_theorem": ["MAIN_THEOREM"]
+  },
+  "proof_path": [
+    "AXIOM_REAL_ANALYSIS",
+    "DEF_LIMSUP",
+    "LEMMA_LIMSUP_FINITE",
+    "LEMMA_UNIFORM_BOUND",
+    "LEMMA_BOUNDED_REPRESENTATIONS",
+    "DEF_CONVOLUTION",
+    "LEMMA_SUM_PAIRS",
+    "AXIOM_PIGEONHOLE",
+    "LEMMA_DENSITY_THRESHOLD",
+    "PROP_I",
+    "PROP_II",
+    "LEMMA_GROWTH_IMPLIES_SMALL",
+    "PROP_III",
+    "LEMMA_CONTRADICTION_FORM",
+    "PROP_CONTRADICTION",
+    "MAIN_THEOREM"
+  ]
+}

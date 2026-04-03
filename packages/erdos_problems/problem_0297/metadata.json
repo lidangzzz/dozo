@@ -1,0 +1,19 @@
+{
+  "number": "297",
+  "prize": "no",
+  "status": {
+    "state": "solved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A092670"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "unit fractions"
+  ]
+}

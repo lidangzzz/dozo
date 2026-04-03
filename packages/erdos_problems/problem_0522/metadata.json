@@ -1,0 +1,20 @@
+{
+  "number": "522",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-12-08"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "analysis",
+    "polynomials",
+    "probability"
+  ]
+}

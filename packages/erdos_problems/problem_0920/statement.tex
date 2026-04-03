@@ -1,0 +1,31 @@
+Let $f_k(n)$ be the maximum possible chromatic number of a graph with $n$ vertices which contains no $K_k$.
+
+Is it true that, for $k\geq 4$,\[f_k(n) \gg \frac{n^{1-\frac{1}{k-1}}}{(\log n)^{c_k}}\]for some constant $c_k>0$?
+
+Graver and Yackel \cite{GrYa68} proved that\[f_k(n) \ll \left(n\frac{\log\log n}{\log n}\right)^{1-\frac{1}{k-1}}.\]It is known that $f_3(n)\asymp (n/\log n)^{1/2}$ (see
+
+).
+
+The lower bound $R(4,m) \gg m^3/(\log m)^4$ of Mattheus and Verstraete \cite{MaVe23} (see
+
+) implies\[f_4(n) \gg \frac{n^{2/3}}{(\log n)^{4/3}}.\]A positive answer to this question would follow from
+
+. The known bounds for that problem imply\[f_k(n) \gg \frac{n^{1-\frac{2}{k+1}}}{(\log n)^{c_k}}.\]See
+
+(and also
+
+) for the case $k=3$.
+
+References
+
+[GrYa68] Graver, Jack E. and Yackel, James,
+
+Some graph theoretic results associated with Ramsey's theorem
+
+. J. Combinatorial Theory (1968), 125--175.
+
+[MaVe23] Mattheus, S. and Verstraete, J.,
+
+The asymptotics of $r(4,t)$
+
+. arXiv:2306.04007 (2023).

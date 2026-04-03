@@ -1,0 +1,21 @@
+{
+  "number": "18",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A005153"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-03-15"
+  },
+  "comments": "practical numbers",
+  "tags": [
+    "number theory",
+    "divisors",
+    "factorials"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "number": "628",
+  "prize": "no",
+  "status": {
+    "state": "falsifiable",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Erd\u0151s-Lov\u00e1sz Tihany Conjecture",
+  "tags": [
+    "graph theory",
+    "chromatic number"
+  ]
+}

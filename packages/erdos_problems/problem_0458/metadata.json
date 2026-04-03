@@ -1,0 +1,19 @@
+{
+  "number": "458",
+  "prize": "no",
+  "status": {
+    "state": "falsifiable",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A056604"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-11-21"
+  },
+  "tags": [
+    "number theory",
+    "primes"
+  ]
+}

@@ -1,0 +1,36 @@
+name = "erdos_problem_0068"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["ErdosProblem0068", "ErdosProblem0033", "ErdosProblem0046", "ErdosProblem0051", "ErdosProblem0055", "ErdosProblem0800", "ErdosProblem0900"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a -> b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.29.0"
+
+[[lean_lib]]
+name = "ErdosProblem0068"
+
+[[lean_lib]]
+name = "ErdosProblem0033"
+
+[[lean_lib]]
+name = "ErdosProblem0046"
+
+[[lean_lib]]
+name = "ErdosProblem0051"
+
+[[lean_lib]]
+name = "ErdosProblem0055"
+
+[[lean_lib]]
+name = "ErdosProblem0800"
+
+[[lean_lib]]
+name = "ErdosProblem0900"

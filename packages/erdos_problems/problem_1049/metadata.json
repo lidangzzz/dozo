@@ -1,0 +1,18 @@
+{
+  "number": "1049",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-09-28"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-02-15"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "irrationality"
+  ]
+}

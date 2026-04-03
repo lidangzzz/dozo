@@ -1,0 +1,18 @@
+{
+  "number": "1023",
+  "prize": "no",
+  "status": {
+    "state": "solved (Lean)",
+    "last_update": "2026-02-10"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-10"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "tags": [
+    "combinatorics"
+  ]
+}

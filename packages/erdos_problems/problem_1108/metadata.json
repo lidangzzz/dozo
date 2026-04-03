@@ -1,0 +1,21 @@
+{
+  "number": "1108",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-11-17"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-10"
+  },
+  "oeis": [
+    "A051761",
+    "A115645",
+    "A025494"
+  ],
+  "tags": [
+    "number theory",
+    "factorials"
+  ]
+}

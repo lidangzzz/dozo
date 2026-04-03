@@ -1,0 +1,19 @@
+{
+  "number": "527",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-09-08"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "analysis",
+    "probability"
+  ]
+}

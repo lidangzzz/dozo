@@ -1,0 +1,20 @@
+{
+  "number": "198",
+  "prize": "no",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2025-11-23"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "additive combinatorics",
+    "sidon sets",
+    "arithmetic progressions"
+  ]
+}

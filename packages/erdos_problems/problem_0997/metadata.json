@@ -1,0 +1,20 @@
+{
+  "number": "997",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-09-07"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-02-14"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "analysis",
+    "discrepancy",
+    "primes"
+  ]
+}

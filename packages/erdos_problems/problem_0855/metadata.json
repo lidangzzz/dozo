@@ -1,0 +1,20 @@
+{
+  "number": "855",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2026-03-14"
+  },
+  "oeis": [
+    "A023193"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-13"
+  },
+  "comments": "second Hardy-Littlewood conjecture",
+  "tags": [
+    "number theory",
+    "primes"
+  ]
+}

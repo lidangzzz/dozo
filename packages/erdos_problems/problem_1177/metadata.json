@@ -1,0 +1,20 @@
+{
+  "number": "1177",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2026-01-23"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2026-01-23"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "set theory",
+    "chromatic number",
+    "hypergraphs"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": "1134",
+  "prize": "\u00a310",
+  "status": {
+    "state": "disproved",
+    "last_update": "2026-01-11"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2026-01-11"
+  },
+  "oeis": [
+    "A185661"
+  ],
+  "tags": [
+    "number theory"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "number": "1148",
+  "prize": "no",
+  "status": {
+    "state": "proved (Lean)",
+    "last_update": "2026-03-17"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-02-01"
+  },
+  "oeis": [
+    "A390380",
+    "A393168"
+  ],
+  "tags": [
+    "number theory"
+  ]
+}

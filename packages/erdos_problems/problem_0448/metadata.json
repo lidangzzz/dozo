@@ -1,0 +1,19 @@
+{
+  "number": "448",
+  "prize": "no",
+  "status": {
+    "state": "disproved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "divisors"
+  ]
+}

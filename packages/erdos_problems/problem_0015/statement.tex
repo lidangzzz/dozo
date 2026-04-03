@@ -1,0 +1,31 @@
+Erd&#337;s Problems
+
+Is it true that\[\sum_{n=1}^\infty(-1)^n\frac{n}{p_n}\]converges, where $p_n$ is the sequence of primes?
+
+Erd\H{o}s suggested that a computer could be used to explore this, and did not see any other method to attack this.
+
+Tao \cite{Ta23} has proved that this series does converge assuming a strong form of the Hardy-Littlewood prime tuples conjecture.
+
+In \cite{Er98} Erd\H{o}s further conjectures that\[\sum_{n=1}^\infty (-1)^n \frac{1}{n(p_{n+1}-p_n)}\]converges and\[\sum_{n=1}^\infty (-1)^n \frac{1}{p_{n+1}-p_n}\]diverges. Weisenberg notes that the existence of infinitely many bounded gaps between primes (as proved by Zhang \cite{Zh14}) implies the latter series does not converge. Weisenberg also has an argument which shows that, assuming the Hardy-Littlewood prime $k$-tuples conjecture, the series is unbounded in at least one direction (positive or negative).
+
+Erd\H{o}s further conjectured that\[\sum_{n=1}^\infty (-1)^n \frac{1}{n(p_{n+1}-p_n)(\log\log n)^c}\]converges for every $c&#62;0$, and reports that he and Nathanson can prove that this series converges absolutely for $c&#62;2$ (and can show, conditional on 'hopeless' conjectures about the primes, that this sum does not converge absolutely for $c=2$).
+
+Sawhney has provided the following proof that this series converges absolutely for $c&#62;2$: note that, whenever $c&#62;1$, the contribution to the sum from gaps $p_{n+1}-p_n\geq \log n$ is convergent, so it suffices to consider only small gaps. The number of $n\leq X$ such that $p_{n+1}-p_n\in [\epsilon\log n,2\epsilon \log n)$ is bounded above by $\ll \epsilon X$ (this can be proved via the Selberg sieve). In particular, applying this bound for $\frac{1}{\log n}\leq \epsilon \leq 1$ of the shape $2^{-j}$ (of which there are at most $\log\log n$ possibilities) shows the desired convergence, since\[\sum \frac{1}{n(\log n)(\log\log n)^{c-1}}\]converges.
+
+[Er98] Erd\H{o}s, Paul,
+
+Some of my new and almost new problems and results in combinatorial number theory
+
+. Number theory (Eger, 1996) (1998), 169-180.
+
+[Ta23] Tao, T.,
+
+The convergence of an alternating series of Erd\H{o}s, assuming the Hardy-Littlewood prime tuples conjecture
+
+. arXiv:2308.07205 (2023).
+
+[Zh14] Zhang, Yitang,
+
+Bounded gaps between primes
+
+. Ann. of Math. (2) (2014), 1121--1174.

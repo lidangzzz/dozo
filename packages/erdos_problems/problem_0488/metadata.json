@@ -1,0 +1,18 @@
+{
+  "number": "488",
+  "prize": "no",
+  "status": {
+    "state": "falsifiable",
+    "last_update": "2026-03-29"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory"
+  ]
+}

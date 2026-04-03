@@ -1,0 +1,43 @@
+Erd&#337;s Problems
+
+Let $f(n)$ be minimal such that there is an intersecting family $\mathcal{F}$ of sets of size $n$ (so $A\cap B\neq\emptyset$ for all $A,B\in \mathcal{F}$) with $\lvert \mathcal{F}\rvert=f(n)$ such that any set $S$ with $\lvert S\rvert \leq n-1$ is disjoint from at least one $A\in \mathcal{F}$.
+
+Is it true that\[f(n) \ll n?\]
+
+Conjectured by Erd\H{o}s and Lov\'{a}sz \cite{ErLo75}, who proved that\[\frac{8}{3}n-3\leq f(n) \ll n^{3/2}\log n\]for all $n$. The upper bound was improved by Kahn \cite{Ka92b} to\[f(n) \ll n\log n.\](The upper bound constructions in both cases are formed by taking a random set of lines from a projective plane of order $n-1$, assuming $n-1$ is a prime power.)
+
+This problem was solved by Kahn \cite{Ka94} who proved the upper bound $f(n) \ll n$. The Erd\H{o}s-Lov\'{a}sz lower bound of $\frac{8}{3}n-O(1)$ has not been improved, and it has been speculated (see e.g. \cite{Ka94}) that the correct answer is $3n+O(1)$.
+
+It is trivial that $f(1)=1$ and $f(2)=3$. The values $f(3)=6$ and $f(4)=9$ were established by Tripathi \cite{Tr14}. Bar\'{a}t and Wanless \cite{BaWa21} proved that $f(5)=13$, and that $13\leq f(6)\leq 18$.
+
+[BaWa21] J. Bar\'{a}t and I. M. Wanless,
+
+Intersecting and 2-intersecting hypergraphs with maximal covering number: the Erd\H{o}s-Lov\'{a}sz theme revisited
+
+. J. Combin. Des. (2021), 260-286.
+
+[ErLo75] Erd\H{o}s, P. and Lov\'{a}sz, L.,
+
+Problems and results on {$3$}-chromatic hypergraphs and some
+
+related questions
+
+. (1975), 609--627.
+
+[Ka92b] Kahn, Jeff,
+
+On a problem of Erd\H{o}s and Lov\'{a}sz: random lines in a projective plane
+
+. Combinatorica (1992), 417-423.
+
+[Ka94] Kahn, Jeff,
+
+On a problem of Erd\H{o}s and Lov\'{a}sz. II. {$n(r)=O(r)$}
+
+. J. Amer. Math. Soc. (1994), 125-143.
+
+[Tr14] A. Tripathi,
+
+A result on intersecting families with maximum transversal size
+
+. arXiv:1409.4610 (2014).

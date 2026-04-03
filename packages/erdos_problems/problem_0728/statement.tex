@@ -1,0 +1,29 @@
+Let $C>0$ and $\epsilon>0$ be sufficiently small. Are there infinitely many integers $a,b,n$ with $a\geq \epsilon n$ and $b\geq \epsilon n$ such that\[a! b! \mid n!(a+b-n)!\]and $a+b>n+C\log n$?
+
+A question of ErdHös, Graham, Ruzsa, and Straus \cite{EGRS75}.
+
+ErdHös \cite{Er68c} proved that if $a!b!\mid n!$ then $a+b\leq n+O(\log n)$.
+
+This problem can be rephrased (taking $k=a+b-n$ and $N=a+b$) as asking for $\binom{N}{k}\mid \binom{N}{a}$.
+
+This problem is ambiguous, and there are a number of trivial solutions to the problem as written. for example, the AlphaProof team has noted that there are solutions with very large $a$ and $b$ - for example, $a=n+w+1$ and $b=\frac{(n+w+1)!}{n!}-1$ for some $w\geq \max(C\log n,\epsilon n)$.
+
+From context presumably the condition $a,b\leq n$ was intended, but here we also have trivial solutions: for example one can take $a=b=n$, or $b=n-1$ and $a$ any large divisor of $n$. No doubt the authors had in mind some condition such as $a,b\leq (1-\epsilon)n$.
+
+Barreto and ChatGPT-5.2 have proved that, for any $0<C_1<C_2$, there are infinitely many $a,b,n$ with $b=n/2$, $a=n/2+O(\log n)$, and\[C_1\log n< a+b-n< C_2\log n\]such that\[a!b!\mid n!(a+b-n)!.\]This appears to answer the question in the spirit it was intended.
+
+See also
+
+.
+
+[EGRS75] ErdHös, P. and Graham, R. L. and Ruzsa, I. Z. and Straus, E. G.,
+
+On the prime factors of $(\sp{2n}\sb{n})$
+
+. Math. Comp. (1975), 83-92.
+
+[Er68c] P. ErdHös,
+
+Aufgabe 557
+
+. Elemente Math. (1968), 111-113.

@@ -1,0 +1,19 @@
+{
+  "number": "912",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A071626"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-26"
+  },
+  "tags": [
+    "number theory",
+    "factorials"
+  ]
+}

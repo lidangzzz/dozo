@@ -1,0 +1,20 @@
+{
+  "number": "495",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-07"
+  },
+  "comments": "Littlewood conjecture",
+  "tags": [
+    "diophantine approximation",
+    "number theory"
+  ]
+}

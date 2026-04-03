@@ -1,0 +1,20 @@
+{
+  "number": "980",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-09-03"
+  },
+  "oeis": [
+    "A053760",
+    "A098990",
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory"
+  ]
+}

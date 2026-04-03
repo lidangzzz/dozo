@@ -1,0 +1,1 @@
+import ErdosProblem0051.Basic

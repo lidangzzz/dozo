@@ -1,0 +1,122 @@
+digraph Erdos40 {
+    // Graph settings
+    rankdir=BT;
+    node [shape=box, style=filled, fontname="Arial"];
+    edge [fontname="Arial"];
+
+    // Layer 7: Root (Theorem) - Red
+    MAIN_THEOREM [fillcolor="#FF6B6B", label="MAIN_THEOREM\nlimsup = ∞", fontsize=14];
+
+    // Layer 6: Contradiction - Orange
+    PROP_CONTRADICTION [fillcolor="#FFA94D", label="PROP_CONTRADICTION\nContradiction reached"];
+
+    // Layer 5: Propositions - Yellow
+    PROP_I [fillcolor="#FFD93D", label="PROP_I\nlimsup<∞ ⇒ |A|≫N^½"];
+    PROP_II [fillcolor="#FFD93D", label="PROP_II\n|A|≫N^½/g(N)"];
+    PROP_III [fillcolor="#FFD93D", label="PROP_III\nN^½/g(N)=o(N^½)"];
+
+    // Layer 4: Key Lemmas - Light Green
+    LEMMA_DENSITY_THRESHOLD [fillcolor="#6BCB77", label="LEMMMA_DENSITY_THRESHOLD\nO(1) reps ⇒ |A|≫N^½"];
+    LEMMA_CONTRADICTION_FORM [fillcolor="#6BCB77", label="LEMMMA_CONTRADICTION_FORM\nIncompatible bounds"];
+
+    // Layer 3: Intermediate Lemmas - Cyan
+    LEMMA_UNIFORM_BOUND [fillcolor="#4D96FF", label="LEMMMA_UNIFORM_BOUND\nlimsup<∞ ⇒ ≤M"];
+    LEMMA_BOUNDED_REPRESENTATIONS [fillcolor="#4D96FF", label="LEMMMA_BOUNDED_REPS\nEach n has ≤M reps"];
+    LEMMA_MAX_CONVOLUTION [fillcolor="#4D96FF", label="LEMMMA_MAX_CONV\nmax ≥ |A|²/2N"];
+
+    // Layer 2: Basic Lemmas - Light Blue
+    LEMMA_LIMSUP_FINITE [fillcolor="#A0C4FF", label="LEMMMA_LIMSUP_FINITE\nlimsup finite ⇒ bound"];
+    LEMMA_SUM_PAIRS [fillcolor="#A0C4FF", label="LEMMMA_SUM_PAIRS\nΣ(1_A*1_A) = |pairs|"];
+    LEMMA_PAIRS_BOUND [fillcolor="#A0C4FF", label="LEMMMA_PAIRS_BOUND\n|pairs|=|A_N|²"];
+    LEMMA_SUPPORT_SIZE [fillcolor="#A0C4FF", label="LEMMMA_SUPPORT_SIZE\n|A+A|≤2N"];
+    LEMMA_MAX_AVERAGE [fillcolor="#A0C4FF", label="LEMMMA_MAX_AVERAGE\nmax ≥ avg"];
+    LEMMA_GROWTH_IMPLIES_SMALL [fillcolor="#A0C4FF", label="LEMMMA_GROWTH_SMALL\ng→∞ ⇒ 1/g→0"];
+
+    // Layer 1: Definitions - Purple
+    DEF_LIMSUP [fillcolor="#C9B1FF", label="DEF_LIMSUP\nlimsup definition"];
+    DEF_CONVOLUTION [fillcolor="#C9B1FF", label="DEF_CONVOLUTION\n(1_A*1_A)(n) definition"];
+    DEF_SUMSET [fillcolor="#C9B1FF", label="DEF_SUMSET\nA+B definition"];
+
+    // Layer 0: Axioms - Gray
+    AXIOM_PIGEONHOLE [fillcolor="#E0E0E0", label="AXIOM_PIGEONHOLE\nPigeonhole principle"];
+    AXIOM_REAL_ANALYSIS [fillcolor="#E0E0E0", label="AXIOM_REAL_ANALYSIS\nReal analysis basics"];
+    AXIOM_SET_THEORY [fillcolor="#E0E0E0", label="AXIOM_SET_THEORY\nSet operations"];
+
+    // Edges - Layer structure
+    {rank=same; AXIOM_PIGEONHOLE; AXIOM_REAL_ANALYSIS; AXIOM_SET_THEORY}
+    {rank=same; DEF_LIMSUP; DEF_CONVOLUTION; DEF_SUMSET}
+    {rank=same; LEMMA_LIMSUP_FINITE; LEMMA_SUM_PAIRS; LEMMA_PAIRS_BOUND; LEMMA_SUPPORT_SIZE; LEMMA_MAX_AVERAGE; LEMMA_GROWTH_IMPLIES_SMALL}
+    {rank=same; LEMMA_UNIFORM_BOUND; LEMMA_BOUNDED_REPRESENTATIONS; LEMMA_MAX_CONVOLUTION}
+    {rank=same; LEMMA_DENSITY_THRESHOLD; LEMMA_CONTRADICTION_FORM}
+    {rank=same; PROP_I; PROP_II; PROP_III}
+    {rank=same; PROP_CONTRADICTION}
+
+    // Edges - Dependencies
+    // Axioms to Definitions
+    AXIOM_REAL_ANALYSIS -> DEF_LIMSUP;
+    AXIOM_SET_THEORY -> DEF_CONVOLUTION;
+    AXIOM_SET_THEORY -> DEF_SUMSET;
+
+    // Definitions to Basic Lemmas
+    DEF_LIMSUP -> LEMMA_LIMSUP_FINITE;
+    DEF_CONVOLUTION -> LEMMA_SUM_PAIRS;
+    DEF_CONVOLUTION -> LEMMA_BOUNDED_REPRESENTATIONS;
+    DEF_SUMSET -> LEMMA_SUPPORT_SIZE;
+
+    // Axioms to Lemmas
+    AXIOM_SET_THEORY -> LEMMA_SUM_PAIRS;
+    AXIOM_SET_THEORY -> LEMMA_SUPPORT_SIZE;
+    AXIOM_PIGEONHOLE -> LEMMA_DENSITY_THRESHOLD;
+    AXIOM_REAL_ANALYSIS -> LEMMA_GROWTH_IMPLIES_SMALL;
+
+    // Basic Lemmas internal
+    LEMMA_PAIRS_BOUND -> LEMMA_SUM_PAIRS;
+
+    // Basic to Intermediate
+    LEMMA_LIMSUP_FINITE -> LEMMA_UNIFORM_BOUND;
+    LEMMA_SUM_PAIRS -> LEMMA_MAX_CONVOLUTION;
+    LEMMA_SUPPORT_SIZE -> LEMMA_MAX_CONVOLUTION;
+    LEMMA_MAX_AVERAGE -> LEMMA_MAX_CONVOLUTION;
+
+    // Intermediate to Intermediate
+    LEMMA_UNIFORM_BOUND -> LEMMA_BOUNDED_REPRESENTATIONS;
+
+    // To Key Lemmas
+    LEMMA_BOUNDED_REPRESENTATIONS -> LEMMA_DENSITY_THRESHOLD;
+    LEMMA_SUM_PAIRS -> LEMMA_DENSITY_THRESHOLD;
+    LEMMA_SUPPORT_SIZE -> LEMMA_DENSITY_THRESHOLD;
+    LEMMA_GROWTH_IMPLIES_SMALL -> PROP_III;
+
+    // Key Lemmas to Propositions
+    LEMMA_UNIFORM_BOUND -> PROP_I;
+    LEMMA_DENSITY_THRESHOLD -> PROP_I;
+
+    // To Contradiction Form
+    PROP_I -> LEMMA_CONTRADICTION_FORM;
+    PROP_III -> LEMMA_CONTRADICTION_FORM;
+
+    // To Contradiction
+    PROP_I -> PROP_CONTRADICTION [label="implies", color=blue];
+    PROP_II -> PROP_CONTRADICTION [label="contradicts", color=red, style=dashed];
+    PROP_III -> PROP_CONTRADICTION;
+    LEMMA_CONTRADICTION_FORM -> PROP_CONTRADICTION;
+
+    // To Main Theorem
+    PROP_CONTRADICTION -> MAIN_THEOREM [label="proves", color=green, penwidth=2];
+
+    // Legend
+    subgraph cluster_legend {
+        label="Legend";
+        style=filled;
+        fillcolor="#F5F5F5";
+
+        legend_axiom [fillcolor="#E0E0E0", label="Axiom"];
+        legend_def [fillcolor="#C9B1FF", label="Definition"];
+        legend_basic [fillcolor="#A0C4FF", label="Basic Lemma"];
+        legend_inter [fillcolor="#4D96FF", label="Intermediate Lemma"];
+        legend_key [fillcolor="#6BCB77", label="Key Lemma"];
+        legend_prop [fillcolor="#FFD93D", label="Proposition"];
+        legend_contra [fillcolor="#FFA94D", label="Contradiction"];
+        legend_theorem [fillcolor="#FF6B6B", label="Theorem"];
+    }
+}

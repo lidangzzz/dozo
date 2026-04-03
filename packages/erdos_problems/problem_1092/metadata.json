@@ -1,0 +1,19 @@
+{
+  "number": "1092",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-10-17"
+  },
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-08"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "geometry",
+    "chromatic number"
+  ]
+}

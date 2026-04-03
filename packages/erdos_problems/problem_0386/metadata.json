@@ -1,0 +1,19 @@
+{
+  "number": "386",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A280992"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-01-11"
+  },
+  "tags": [
+    "number theory",
+    "binomial coefficients"
+  ]
+}

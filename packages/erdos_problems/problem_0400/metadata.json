@@ -1,0 +1,19 @@
+{
+  "number": "400",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2026-03-19"
+  },
+  "tags": [
+    "number theory",
+    "factorials"
+  ]
+}

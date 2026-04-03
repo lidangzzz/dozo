@@ -1,0 +1,22 @@
+{
+  "number": "669",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A003035",
+    "A006065",
+    "A008997",
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "comments": "orchard problems",
+  "tags": [
+    "geometry"
+  ]
+}

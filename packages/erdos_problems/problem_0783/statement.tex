@@ -1,0 +1,35 @@
+Fix some constant $C>0$ and let $N$ be large. Let $A\subseteq \{2,\ldots,N\}$ be such that $(a,b)=1$ for all $a\neq b\in A$ and $\sum_{n\in A}\frac{1}{n}\leq C$.
+
+What choice of such an $A$ minimises the number of integers $m\leq N$ not divisible by any $a\in A$?
+
+Erd\H{o}s \cite{Er73} suggests that, if $p_i$ is the $i$th prime, then choosing $A=\{p_r<\cdots<p_t\}$, where $p_t$ is the largest prime $\leq N$ and $r$ is minimal such that $\sum_{p\in A}\frac{1}{p}\leq C$ 'either gives the extremal sequence (or at least nearly gives the minimum)'.
+
+Chojeckl
+
+this is the extremal sequence when $C\leq \log 2$.
+
+Hunter in the comments notes that there are cases where this is not the literal extremal sequence, since small improving perturbations are possible. Tao suggests the problem of whether the minimum number of integers in $[1,N]$ not divisible by any $a\in A$ is\[(\rho(e^C)+o(1))N,\]which the construction above shows is achievable.
+
+Hildebrand \cite{Hi87b} has proved that this weak form of the conjecture is true if $A$ is a set of primes (answering a question of Erd\H{o}s and Ruzsa \cite{ErRu80}).
+
+References
+
+[Er73] Erd\H{o}s, P.,
+
+Problems and results on combinatorial number theory
+
+. A survey of combinatorial theory (Proc. Internat. Sympos., Colorado State Univ., Fort Collins, Colo., 1971) (1973), 117-138.
+
+[ErRu80] Erd\H os, P. and Ruzsa, I. Z.,
+
+On the small sieve. {I}. {S}ifting by primes
+
+. J. Number Theory (1980), 385--394.
+
+[Hi87b] Hildebrand, Adolf,
+
+Quantitative mean value theorems for nonnegative
+
+multiplicative functions. {II}
+
+. Acta Arith. (1987), 209--260.

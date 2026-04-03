@@ -1,0 +1,19 @@
+{
+  "number": "1024",
+  "prize": "no",
+  "status": {
+    "state": "solved",
+    "last_update": "2025-09-12"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-10"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "tags": [
+    "graph theory",
+    "hypergraphs"
+  ]
+}

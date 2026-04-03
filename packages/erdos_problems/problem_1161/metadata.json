@@ -1,0 +1,18 @@
+{
+  "number": "1161",
+  "prize": "no",
+  "status": {
+    "state": "solved",
+    "last_update": "2026-01-26"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2026-01-23"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "tags": [
+    "group theory"
+  ]
+}

@@ -1,0 +1,19 @@
+Show that, for any $n\geq 5$, the binomial coefficient $\binom{2n}{n}$ is not squarefree.
+
+It is easy to see that $4\mid \binom{2n}{n}$ except when $n=2^k$, and hence it suffices to prove this when $n$ is a power of $2$.Proved by S\'{a}rk\"{o}zy \cite{Sa85} for all sufficiently large $n$, and independently by Granville and Ramar\'{e} \cite{GrRa96} and Velammal \cite{Ve95} for all $n\geq 5$.More generally, if $f(n)$ is the largest integer such that, for some prime $p$, we have $p^{f(n)}$ dividing $\binom{2n}{n}$, then $f(n)$ should tend to infinity with $n$. Can one even disprove that $f(n)\gg \log n$?Sander \cite{Sa92} proved that $f(n)\to \infty$, and later \cite{Sa95} quantified this to $f(n) \gg (\log n)^{1/10-o(1)}$. Sander \cite{Sa95} also proved that $f(n)\ll \log n$ for all $n$, and that $f(n) \gg \log n$ for almost all $n$. The proofs of the latter two facts are very easy using -- indeed, this immediately implies that any $p$ divides $\binom{2n}{n}$ with multiplicity $\ll \log_p n$, and that the multiplicity with which $2$ divides $\binom{2n}{n}$ is equal to the number of $1$s in the binary expansion of $n$, which is $\gg \log n$ for almost all $n$.ErdHös and Kolesnik \cite{ErKo99} improved the lower bound for all $n$ to\[f(n) \gg (\log n)^{1/4-o(1)}.\]It remains open whether $f(n) \gg \log n$ for all $n$. Sander \cite{Sa92b} proved that, for all $0<\epsilon<1$, if $n$ is sufficiently large and $\lvert d\rvert\leq n^{1-\epsilon}$ then $\binom{2n+d}{n}$ is not squarefree.The largest $n$ known for which $\binom{2n}{n}$ is not divisible by the square of an odd prime is $n=786$ (found by Levine). Guy \cite{Gu04} reports that ErdHös 'feels sure that there are no larger such $n$'.See also .This is mentioned in problem B33 of Guy's collection \cite{Gu04}.
+
+[ErKo99] ErdHös, Paul and Kolesnik, Grigori, Prime power divisors of binomial coefficients. Discrete Math. (1999), 101--117.
+
+[GrRa96] Granville, Andrew and Ramar\'{e}, Olivier, Explicit bounds on exponential sums and the scarcity ofsquarefree binomial coefficients. Mathematika (1996), 73--107.
+
+[Gu04] Guy, Richard K., Unsolved problems in number theory. (2004), xviii+437.
+
+[Sa85] S\'{a}rk\"{o}zy, A., On divisors of binomial coefficients. Journal of Number Theory (1985), 70-80.
+
+[Sa92] Sander, J. W., Prime power divisors of binomial coefficients. J. Reine Angew. Math. (1992), 1--20.
+
+[Sa92b] Sander, J. W., On prime divisors of binomial coefficients. Bull. London Math. Soc. (1992), 140--142.
+
+[Sa95] Sander, J. W., On the order of prime powers dividing {$\binom {2n}n$}. Acta Math. (1995), 85--118.
+
+[Ve95] Velammal, G., Is the binomial coefficient {$\binom {2n}n$} squarefree?. Hardy-Ramanujan J. (1995), 23--45.

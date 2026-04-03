@@ -1,0 +1,19 @@
+{
+  "number": "871",
+  "prize": "no",
+  "status": {
+    "state": "disproved (Lean)",
+    "last_update": "2026-01-05"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "additive basis"
+  ]
+}

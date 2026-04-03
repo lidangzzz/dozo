@@ -1,0 +1,49 @@
+# Erdős Problem #345
+
+## Status
+- **State**: open
+- **Last Update**: 2025-08-31
+
+## Prize
+None
+
+## Tags
+number theory, complete sequences
+
+## OEIS Sequences
+[A001661](https://oeis.org/A001661)
+
+## Formalized in Lean
+- **State**: no
+- **Last Update**: 2025-08-31
+
+## Additional Comments
+None
+
+## Links
+- **Main Page**: [https://www.erdosproblems.com/345](https://www.erdosproblems.com/345)
+- **LaTeX Source**: [https://www.erdosproblems.com/latex/345](https://www.erdosproblems.com/latex/345)
+- **Discussion**: [https://www.erdosproblems.com/forum/discuss/345](https://www.erdosproblems.com/forum/discuss/345)
+
+## Raw Metadata
+```json
+{
+  "number": "345",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A001661"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "number theory",
+    "complete sequences"
+  ]
+}
+```

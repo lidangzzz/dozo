@@ -1,0 +1,19 @@
+{
+  "number": "1019",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-11-21"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-10"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "tags": [
+    "graph theory",
+    "planar graphs"
+  ]
+}

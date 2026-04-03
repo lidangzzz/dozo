@@ -1,0 +1,19 @@
+{
+  "number": "822",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-10-14"
+  },
+  "oeis": [
+    "A121048",
+    "A155085"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-12-10"
+  },
+  "tags": [
+    "number theory"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": "61",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "N/A"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-09-30"
+  },
+  "tags": [
+    "graph theory"
+  ]
+}

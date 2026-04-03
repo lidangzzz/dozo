@@ -1,0 +1,37 @@
+Let $\omega(G)$ denote the clique number of $G$ and $\chi(G)$ the chromatic number. If $f(n)$ is the maximum value of $\chi(G)/\omega(G)$, as $G$ ranges over all graphs on $n$ vertices, then does\[\lim_{n\to\infty}\frac{f(n)}{n/(\log_2n)^2}\]exist?
+
+Tutte and Zykov \cite{Zy52} independently proved that for every $k$ there is a graph with $\omega(G)=2$ and $\chi(G)=k$. ErdHös \cite{Er61d} proved that for every $n$ there is a graph on $n$ vertices with $\omega(G)=2$ and $\chi(G)\gg n^{1/2}/\log n$, whence $f(n) \gg n^{1/2}/\log n$.
+
+ErdHös \cite{Er67c} proved that\[f(n) \asymp \frac{n}{(\log_2n)^2}\]and that the limit in question, if it exists, must be in $[1/4,4]$. (The upper bound he states as $1$, but \cite{AFM25} note the method actually gives $4$.)
+
+Araujo, Filipe, and Miyazaki \cite{AFM25} prove that if $\lim\frac{\log R(k)}{k}$ exists and is equal to $C$ (see
+
+), and also $R(s,t)\leq R(k)$ for all $st\leq k^2$, then the limit in this question also exists and is equal to $C^2$. Using this connection they improve the upper bound from $4$ to $\approx 3.7$.
+
+See also
+
+.
+
+[AFM25] I. Araujo, R. Filipe, and R. Miyazaki,
+
+A note on the maximum ratio between chromatic number and clique number
+
+. arXiv:252.16062 (2025).
+
+[Er61d] ErdHös, P.,
+
+Graph theory and probability. II
+
+. Canadian J. Math. (1961), 346-352.
+
+[Er67c] ErdHös, P.,
+
+Some remarks on chromatic graphs
+
+. Colloq. Math. (1967), 253-256.
+
+[Zy52] Zykov, A. A.,
+
+On some properties of linear complexes
+
+. Amer. Math. Soc. Translation (1952), 33.

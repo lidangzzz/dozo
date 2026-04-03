@@ -1,0 +1,18 @@
+{
+  "number": "1050",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-09-28"
+  },
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-09-28"
+  },
+  "oeis": [
+    "A331372"
+  ],
+  "tags": [
+    "irrationality"
+  ]
+}

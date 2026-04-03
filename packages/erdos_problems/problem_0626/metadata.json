@@ -1,0 +1,20 @@
+{
+  "number": "626",
+  "prize": "no",
+  "status": {
+    "state": "open",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "possible"
+  ],
+  "formalized": {
+    "state": "no",
+    "last_update": "2025-08-31"
+  },
+  "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+  ]
+}

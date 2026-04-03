@@ -1,0 +1,24 @@
+{
+  "number": "219",
+  "prize": "no",
+  "status": {
+    "state": "proved",
+    "last_update": "2025-08-31"
+  },
+  "oeis": [
+    "A005115",
+    "A113827",
+    "A123556"
+  ],
+  "formalized": {
+    "state": "yes",
+    "last_update": "2025-08-31"
+  },
+  "comments": "Green-Tao theorem",
+  "tags": [
+    "number theory",
+    "additive combinatorics",
+    "primes",
+    "arithmetic progressions"
+  ]
+}
